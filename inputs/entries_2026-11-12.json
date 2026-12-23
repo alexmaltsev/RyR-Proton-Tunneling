@@ -1,0 +1,862 @@
+[
+ {
+  "id": "26IO",
+  "title": "Structure of recombinant RyR2 in the open state (Ca2+ dataset)",
+  "resolution": 2.73,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the open state (Ca2+ dataset)"
+ },
+ {
+  "id": "26IP",
+  "title": "Structure of recombinant RyR2 in the closed state (EGTA dataset)",
+  "resolution": 2.83,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the closed state (EGTA dataset)"
+ },
+ {
+  "id": "6JV2",
+  "title": "Structure of RyR2 (P/L-Ca2+/Ca2+-CaM dataset)",
+  "resolution": 4.4,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6WOV",
+  "title": "Cryo-EM structure of recombinant mouse Ryanodine Receptor type 2 wild type in complex with FKBP12.6",
+  "resolution": 5.1,
+  "released": "2020-08-05",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Sci Adv 2020: Structural mechanism of two gain-of-function cardiac and skeletal RyR mutations at an equivalent site by cryo-EM."
+ },
+ {
+  "id": "7UA3",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state in the presence of Calmodulin",
+  "resolution": 2.97,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "8RRS",
+  "title": "Structure of mouse RyR2 solubilised in detergent in open state in complex with Ca2+, ATP, caffeine and Nb9657.",
+  "resolution": 3.4,
+  "released": "2024-10-09",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "J.Biol.Chem. 2024: Rapid small-scale nanobody-assisted purification of ryanodine receptors for cryo-EM."
+ },
+ {
+  "id": "8UXE",
+  "title": "Structure of PKA phosphorylated human RyR2-R420Q in the closed state in the presence of ARM210",
+  "resolution": 3.53,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "KVR",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXH",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state in the presence of calcium",
+  "resolution": 3.52,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXL",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state in the presence of calcium and calmodulin",
+  "resolution": 3.12,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXM",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the open state in the presence of calcium and calmodulin",
+  "resolution": 3.56,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXI",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the open state in the presence of calcium",
+  "resolution": 3.29,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXG",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the closed state in the presence of ARM210",
+  "resolution": 3.08,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "KVR",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXF",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state",
+  "resolution": 3.13,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UXC",
+  "title": "Structure of PKA phosphorylated human RyR2-R420Q in the primed state",
+  "resolution": 2.86,
+  "released": "2023-11-22",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UQ5",
+  "title": "Structure of human RyR2-S2808D in the primed state in the presence of Rapamycin",
+  "resolution": 3.96,
+  "released": "2023-11-15",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UQ4",
+  "title": "Structure of human RyR2-S2808D in the subprimed state in the presence of H2O2/NOC-12/GSH",
+  "resolution": 3.64,
+  "released": "2023-11-15",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UQ3",
+  "title": "Structure of human RyR2-S2808D in the closed state in the presence of ARM210",
+  "resolution": 3.18,
+  "released": "2023-11-15",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "KVR",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8UQ2",
+  "title": "Structure of human RyR2-S2808D in the subprimed state",
+  "resolution": 2.98,
+  "released": "2023-11-15",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders."
+ },
+ {
+  "id": "8DVV",
+  "title": "Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under open-state conditions",
+  "resolution": 3.68,
+  "released": "2024-01-31",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under open-state conditions"
+ },
+ {
+  "id": "8DTZ",
+  "title": "Recombinant mouse RyR2 triple phosphonull mutant S2807A/S2813A/S2030A in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "resolution": 3.6,
+  "released": "2024-01-31",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphonull mutant S2807A/S2813A/S2030A in complex with FKBP12.6 and nanodisc under closed-state conditions"
+ },
+ {
+  "id": "8DTY",
+  "title": "Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "resolution": 3.5,
+  "released": "2024-01-31",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under closed-state conditions"
+ },
+ {
+  "id": "7VMS",
+  "title": "Structure of recombinant RyR2 mutant K4593A (Ca2+ dataset)",
+  "resolution": 3.8,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations"
+ },
+ {
+  "id": "7VMR",
+  "title": "Structure of recombinant RyR2 mutant K4593A (EGTA dataset)",
+  "resolution": 3.3,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7VMQ",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 3, open state)",
+  "resolution": 3.7,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations"
+ },
+ {
+  "id": "7VMP",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 2, open state)",
+  "resolution": 3.5,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7VMO",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 1, open state)",
+  "resolution": 3.5,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7VMN",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 2, closed state)",
+  "resolution": 3.5,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7VMM",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 1, closed state)",
+  "resolution": 3.5,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7VML",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 1&2, closed state)",
+  "resolution": 3.3,
+  "released": "2022-08-10",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations."
+ },
+ {
+  "id": "7UA9",
+  "title": "Structure of dephosphorylated human RyR2 in the open state",
+  "resolution": 3.59,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7UA5",
+  "title": "Structure of dephosphorylated human RyR2 in the closed state",
+  "resolution": 2.83,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7UA4",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the open state in the presence of Calmodulin",
+  "resolution": 2.93,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7UA1",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state in the presence of ARM210",
+  "resolution": 2.99,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "KVR",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7U9Z",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the open state",
+  "resolution": 3.29,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7U9X",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state",
+  "resolution": 2.58,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7U9T",
+  "title": "Structure of PKA phosphorylated human RyR2 in the closed state in the presence of Calmodulin",
+  "resolution": 2.68,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7U9R",
+  "title": "Structure of PKA phosphorylated human RyR2 in the open state",
+  "resolution": 3.69,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "7U9Q",
+  "title": "Structure of PKA phosphorylated human RyR2 in the closed state",
+  "resolution": 3.11,
+  "released": "2022-08-03",
+  "organism": "Homo sapiens",
+  "length": 4967,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment."
+ },
+ {
+  "id": "6WOU",
+  "title": "Cryo-EM structure of recombinant mouse Ryanodine Receptor type 2 mutant R176Q in complex with FKBP12.6 in nanodisc",
+  "resolution": 3.27,
+  "released": "2020-08-05",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Sci Adv 2020: Structural mechanism of two gain-of-function cardiac and skeletal RyR mutations at an equivalent site by cryo-EM."
+ },
+ {
+  "id": "6JRS",
+  "title": "Structure of RyR2 (*F/A/C/L-Ca2+/Ca2+-CaM dataset)",
+  "resolution": 3.7,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JRR",
+  "title": "Structure of RyR2 (*F/A/C/L-Ca2+ dataset)",
+  "resolution": 3.9,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JIY",
+  "title": "Structure of RyR2 (F/A/C/H-Ca2+/Ca2+CaM dataset)",
+  "resolution": 3.9,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JIU",
+  "title": "Structure of RyR2 (F/A/C/L-Ca2+/Ca2+CaM dataset)",
+  "resolution": 4.2,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JII",
+  "title": "Structure of RyR2 (F/A/C/L-Ca2+/apo-CaM-M dataset)",
+  "resolution": 4.2,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "Ryr2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JI8",
+  "title": "Structure of RyR2 (F/apoCaM dataset)",
+  "resolution": 3.6,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JI0",
+  "title": "Structure of RyR2 (F/A/C/Ca2+ dataset)",
+  "resolution": 4.2,
+  "released": "2019-07-17",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin."
+ },
+ {
+  "id": "6JHN",
+  "title": "Structure of RyR2 (F/C/Ca2+ dataset)",
+  "resolution": 4.5,
+  "released": "2019-12-11",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "CA",
+   "CFF",
+   "ZN"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators."
+ },
+ {
+  "id": "6JH6",
+  "title": "Structure of RyR2 (F/A/Ca2+ dataset)",
+  "resolution": 4.8,
+  "released": "2019-12-11",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ATP",
+   "ZN"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators."
+ },
+ {
+  "id": "6JGZ",
+  "title": "Structure of RyR2 (F/P/Ca2+ dataset)",
+  "resolution": 4.6,
+  "released": "2019-12-11",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators."
+ },
+ {
+  "id": "6JG3",
+  "title": "Cryo-EM structure of RyR2 (Ca2+ alone dataset)",
+  "resolution": 6.1,
+  "released": "2019-12-11",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators."
+ },
+ {
+  "id": "5GOA",
+  "title": "Cryo-EM structure of RyR2 in open state",
+  "resolution": 4.2,
+  "released": "2016-10-05",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Science 2016: Structural basis for the gating mechanism of the type 2 ryanodine receptor RyR2"
+ },
+ {
+  "id": "5GO9",
+  "title": "Cryo-EM structure of RyR2 in closed state",
+  "resolution": 4.4,
+  "released": "2016-10-05",
+  "organism": "Sus scrofa",
+  "length": 4968,
+  "description": "RyR2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "Science 2016: Structural basis for the gating mechanism of the type 2 ryanodine receptor RyR2"
+ },
+ {
+  "id": "26IX",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset, Local refinement of Core domain)",
+  "resolution": 2.65,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset, Local refinement of Core domain)"
+ },
+ {
+  "id": "26IW",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "resolution": 3.02,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset, Local refinement of Core domain)"
+ },
+ {
+  "id": "26IV",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "resolution": 2.64,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset, Local refinement of Core domain)"
+ },
+ {
+  "id": "26IU",
+  "title": "Structure of recombinant RyR2 in the closed state (EGTA dataset, Local refinement of Core domain)",
+  "resolution": 2.58,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the closed state (EGTA dataset, Local refinement of Core domain)"
+ },
+ {
+  "id": "26IT",
+  "title": "Structure of recombinant RyR2 in the open state (Ca2+ dataset, Local refinement of Core domain)",
+  "resolution": 2.46,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the open state (Ca2+ dataset, Local refinement of Core domain)"
+ },
+ {
+  "id": "26IS",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset)",
+  "resolution": 2.9,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset)"
+ },
+ {
+  "id": "26IR",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset)",
+  "resolution": 3.35,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset)"
+ },
+ {
+  "id": "26IQ",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset)",
+  "resolution": 2.89,
+  "released": "2026-11-04",
+  "organism": "Mus musculus",
+  "length": 4966,
+  "description": "Ryanodine receptor 2",
+  "ligands": [
+   "A1MG7",
+   "CA",
+   "ZN"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset)"
+ }
+]

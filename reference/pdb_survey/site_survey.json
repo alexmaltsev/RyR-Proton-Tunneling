@@ -1,0 +1,1995 @@
+[
+ {
+  "id": "26IO",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.718567741549505,
+  "OO_range": [
+   2.700855234920962,
+   2.7518228504029865
+  ],
+  "B_site": 99.121875,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.414707854529264,
+   3.2005211643157887
+  ],
+  "B": [
+   2.3129701354383143,
+   2.851132860728136
+  ],
+  "T": 2.1306494761829096,
+  "Q": 3.7822832031479727,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 2.73,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 in the open state (Ca2+ dataset)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the open state (Ca2+ dataset)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IP",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.647935691386424,
+  "OO_range": [
+   4.646130540568156,
+   4.650275690752115
+  ],
+  "B_site": 122.953125,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 2.83,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in the closed state (EGTA dataset)",
+  "ligands": [],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the closed state (EGTA dataset)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "6JV2",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.868739834824521,
+  "OO_range": [
+   2.868565843762341,
+   2.8687978318452485
+  ],
+  "B_site": 153.435,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.504048671471837,
+   2.603897079379288
+  ],
+  "B": [
+   2.5290668730584587,
+   4.095319553498789
+  ],
+  "T": 2.467190349638075,
+  "Q": 5.98945538617204,
+  "class": "both glutamates hold the ion",
+  "organism": "Sus scrofa",
+  "resolution": 4.4,
+  "state": "?",
+  "title": "Structure of RyR2 (P/L-Ca2+/Ca2+-CaM dataset)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6WOV",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.2409664642313825,
+  "OO_range": [
+   5.24076253993633,
+   5.241170479959599
+  ],
+  "B_site": 93.78498124999999,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 5.1,
+  "state": "?",
+  "title": "Cryo-EM structure of recombinant mouse Ryanodine Receptor type 2 wild type in complex with FKBP12.6",
+  "ligands": [],
+  "citation": "Sci Adv 2020: Structural mechanism of two gain-of-function cardiac and skeletal RyR mutations at an equivalent site by cryo-EM.",
+  "released": "2020-08-05"
+ },
+ {
+  "id": "7UA3",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.806532888428881,
+  "OO_range": [
+   4.806192775992244,
+   4.806846471440533
+  ],
+  "B_site": 48.448750000000004,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.97,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state in the presence of Calmodulin",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "8RRS",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.988836969459305,
+  "OO_range": [
+   2.988018406904492,
+   2.989573548183751
+  ],
+  "B_site": 44.4125,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.76565212667446,
+   4.187839704854216
+  ],
+  "B": [
+   2.2244704805348006,
+   3.128969338382834
+  ],
+  "T": 2.3431270646626103,
+  "Q": 6.555797889292709,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 3.4,
+  "state": "open",
+  "title": "Structure of mouse RyR2 solubilised in detergent in open state in complex with Ca2+, ATP, caffeine and Nb9657.",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "J.Biol.Chem. 2024: Rapid small-scale nanobody-assisted purification of ryanodine receptors for cryo-EM.",
+  "released": "2024-10-09"
+ },
+ {
+  "id": "8UXE",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.4469729170033805,
+  "OO_range": [
+   5.44663878001836,
+   5.447188173727821
+  ],
+  "B_site": 72.035,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.53,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420Q in the closed state in the presence of ARM210",
+  "ligands": [
+   "ATP",
+   "KVR"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXH",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.979393799335617,
+  "OO_range": [
+   2.9789127211115263,
+   2.9796887421339515
+  ],
+  "B_site": 71.89375000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.6248910828637007,
+   3.4501146258625304
+  ],
+  "B": [
+   2.5013193247510497,
+   3.3250469701727297
+  ],
+  "T": 2.881239029759378,
+  "Q": 7.622216145578815,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 3.52,
+  "state": "primed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state in the presence of calcium",
+  "ligands": [
+   "ATP",
+   "CA"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXL",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.3591267050283795,
+  "OO_range": [
+   3.3588326841330103,
+   3.3592680750425434
+  ],
+  "B_site": 80.33,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   4.017230512360703,
+   4.653232112708622
+  ],
+  "B": [
+   2.9814862718221327,
+   4.350054153052206
+  ],
+  "T": 3.375683507083661,
+  "Q": 3.2552928338515055,
+  "class": "ion on B/T side, A released",
+  "organism": "Homo sapiens",
+  "resolution": 3.12,
+  "state": "primed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state in the presence of calcium and calmodulin",
+  "ligands": [
+   "ATP",
+   "CA"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXM",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.033383555320134,
+  "OO_range": [
+   2.033012051120229,
+   2.0336995845011208
+  ],
+  "B_site": 71.455,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   1.5922983436419345,
+   2.911735353579167
+  ],
+  "B": [
+   1.1381978998296067,
+   3.108614372472359
+  ],
+  "T": 2.611734555102144,
+  "Q": 6.656804365540628,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 3.56,
+  "state": "open",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the open state in the presence of calcium and calmodulin",
+  "ligands": [
+   "ATP",
+   "CA"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXI",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.5092792235184396,
+  "OO_range": [
+   3.508832569388279,
+   3.509613084087758
+  ],
+  "B_site": 66.55125000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.5364911064445104,
+   3.3824046764041635
+  ],
+  "B": [
+   2.4558706918034527,
+   3.9504154975409076
+  ],
+  "T": 2.465538932125689,
+  "Q": 3.9923736643718915,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 3.29,
+  "state": "open",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the open state in the presence of calcium",
+  "ligands": [
+   "ATP",
+   "CA"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXG",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.504493304034043,
+  "OO_range": [
+   5.504107284564815,
+   5.5052609384115545
+  ],
+  "B_site": 66.61500000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.08,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the closed state in the presence of ARM210",
+  "ligands": [
+   "ATP",
+   "KVR"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXF",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.488013892590889,
+  "OO_range": [
+   4.487713226131992,
+   4.488331984156239
+  ],
+  "B_site": 59.26625,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.13,
+  "state": "primed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420W in the primed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UXC",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 3.8616161558613094,
+  "OO_range": [
+   3.861243064092205,
+   3.862259701262977
+  ],
+  "B_site": 63.64,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.86,
+  "state": "primed",
+  "title": "Structure of PKA phosphorylated human RyR2-R420Q in the primed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-22"
+ },
+ {
+  "id": "8UQ5",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.437083247122491,
+  "OO_range": [
+   4.436927315158521,
+   4.437135224443813
+  ],
+  "B_site": 81.85499999999999,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.96,
+  "state": "primed",
+  "title": "Structure of human RyR2-S2808D in the primed state in the presence of Rapamycin",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-15"
+ },
+ {
+  "id": "8UQ4",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 2.9059276876341595,
+  "OO_range": [
+   2.9056582730940734,
+   2.9060230556552815
+  ],
+  "B_site": 92.58125000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.64,
+  "state": "primed",
+  "title": "Structure of human RyR2-S2808D in the subprimed state in the presence of H2O2/NOC-12/GSH",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-15"
+ },
+ {
+  "id": "8UQ3",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.654951174311899,
+  "OO_range": [
+   5.654167401129876,
+   5.655377087339093
+  ],
+  "B_site": 70.79,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.18,
+  "state": "closed",
+  "title": "Structure of human RyR2-S2808D in the closed state in the presence of ARM210",
+  "ligands": [
+   "ATP",
+   "KVR"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-15"
+ },
+ {
+  "id": "8UQ2",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.297057824151546,
+  "OO_range": [
+   5.296444184544957,
+   5.297532255682816
+  ],
+  "B_site": 59.41375,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.98,
+  "state": "primed",
+  "title": "Structure of human RyR2-S2808D in the subprimed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Nat Commun 2024: Structural basis for ryanodine receptor type 2 leak in heart failure and arrhythmogenic disorders.",
+  "released": "2023-11-15"
+ },
+ {
+  "id": "8DVV",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.2213965532531117,
+  "OO_range": [
+   3.22090825699831,
+   3.2220133457203133
+  ],
+  "B_site": 43.625,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   4.647606300951132,
+   5.966365823992812
+  ],
+  "B": [
+   2.332267417189753,
+   2.844830834971153
+  ],
+  "T": 2.3677898147380176,
+  "Q": 2.3244565765475236,
+  "class": "ion on B/T side, A released",
+  "organism": "Mus musculus",
+  "resolution": 3.68,
+  "state": "open",
+  "title": "Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under open-state conditions",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under open-state conditions",
+  "released": "2024-01-31"
+ },
+ {
+  "id": "8DTZ",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.539097487386667,
+  "OO_range": [
+   4.539097487386634,
+   4.539097487386689
+  ],
+  "B_site": 15.280000000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.6,
+  "state": "closed",
+  "title": "Recombinant mouse RyR2 triple phosphonull mutant S2807A/S2813A/S2030A in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "ligands": [],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphonull mutant S2807A/S2813A/S2030A in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "released": "2024-01-31"
+ },
+ {
+  "id": "8DTY",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.323009391335189,
+  "OO_range": [
+   4.322625706674103,
+   4.323231892924547
+  ],
+  "B_site": 36.735,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.5,
+  "state": "closed",
+  "title": "Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "ligands": [],
+  "citation": "To Be Published None: Recombinant mouse RyR2 triple phosphomimetic mutant S2807D/S2813D/S2030D in complex with FKBP12.6 and nanodisc under closed-state conditions",
+  "released": "2024-01-31"
+ },
+ {
+  "id": "7VMS",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.055894920362266,
+  "OO_range": [
+   3.0554248477093964,
+   3.0567083603117666
+  ],
+  "B_site": 14.42,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   3.465516263614516,
+   4.21130548309562
+  ],
+  "B": [
+   2.40338086249131,
+   4.127491035724172
+  ],
+  "T": 2.4468402344302973,
+  "Q": 4.367415172088455,
+  "class": "ion nearby, loosely held",
+  "organism": "Mus musculus",
+  "resolution": 3.8,
+  "state": "?",
+  "title": "Structure of recombinant RyR2 mutant K4593A (Ca2+ dataset)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMR",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.991970195778751,
+  "OO_range": [
+   4.99158191358209,
+   4.992277836819582
+  ],
+  "B_site": 10.013749999999998,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.3,
+  "state": "?",
+  "title": "Structure of recombinant RyR2 mutant K4593A (EGTA dataset)",
+  "ligands": [],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMQ",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.1889152489782635,
+  "OO_range": [
+   3.1886164711360254,
+   3.189119627734276
+  ],
+  "B_site": 9.77891625,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.9551482909979594,
+   4.997362148636856
+  ],
+  "B": [
+   2.5000135827213468,
+   2.681394209965002
+  ],
+  "T": 2.8719112319014175,
+  "Q": 3.114049885612937,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 3.7,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 3, open state)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMP",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.2201677913210145,
+  "OO_range": [
+   3.2197313552530837,
+   3.220737493183822
+  ],
+  "B_site": 16.89822,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   3.06698275766467,
+   5.070346509404595
+  ],
+  "B": [
+   2.4386745621776718,
+   2.876015290994341
+  ],
+  "T": 2.965146939096587,
+  "Q": 3.127608434861696,
+  "class": "ion nearby, loosely held",
+  "organism": "Mus musculus",
+  "resolution": 3.5,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 2, open state)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMO",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.2224636341467816,
+  "OO_range": [
+   3.22206471070957,
+   3.222851377274473
+  ],
+  "B_site": 9.354681249999999,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.8564466819660685,
+   4.88675670945518
+  ],
+  "B": [
+   2.4384096946987617,
+   2.5922670800224035
+  ],
+  "T": 2.8842853459796713,
+  "Q": 3.184281817681634,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 3.5,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 (Ca2+ dataset, class 1, open state)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMN",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.193645687333207,
+  "OO_range": [
+   5.193035143343458,
+   5.194327290419813
+  ],
+  "B_site": 30.032193750000005,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.5,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 2, closed state)",
+  "ligands": [],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VMM",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.136820155596577,
+  "OO_range": [
+   5.136352888967062,
+   5.137336469416815
+  ],
+  "B_site": 10.601365000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.5,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 1, closed state)",
+  "ligands": [],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7VML",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.128147076973349,
+  "OO_range": [
+   5.127631617033319,
+   5.12894969755016
+  ],
+  "B_site": 33.29859875,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.3,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 (EGTA dataset, class 1&2, closed state)",
+  "ligands": [],
+  "citation": "Nat Commun 2022: Molecular basis for gating of cardiac ryanodine receptor explains the mechanisms for gain- and loss-of function mutations.",
+  "released": "2022-08-10"
+ },
+ {
+  "id": "7UA9",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.115641210000746,
+  "OO_range": [
+   3.115191486891298,
+   3.116061295931146
+  ],
+  "B_site": 77.50899000000001,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.4561785451791716,
+   2.7492772342547678
+  ],
+  "B": [
+   2.4313815695307133,
+   2.4946119150327095
+  ],
+  "T": 2.4324615928421127,
+  "Q": 4.138573873368454,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 3.59,
+  "state": "open",
+  "title": "Structure of dephosphorylated human RyR2 in the open state",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7UA5",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.364477405821489,
+  "OO_range": [
+   5.364103373351413,
+   5.3651547042000445
+  ],
+  "B_site": 53.5659275,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.83,
+  "state": "closed",
+  "title": "Structure of dephosphorylated human RyR2 in the closed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7UA4",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.9882524450922396,
+  "OO_range": [
+   2.9879526435337134,
+   2.98863781679883
+  ],
+  "B_site": 48.46,
+  "waters_at_site": 0.0,
+  "waters_total": 12,
+  "ion": "CA",
+  "A": [
+   2.522473459945375,
+   3.1237642566453343
+  ],
+  "B": [
+   2.3820787005523405,
+   3.0187573370155123
+  ],
+  "T": 2.4089284887104054,
+  "Q": 4.220736973230649,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 2.93,
+  "state": "open",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the open state in the presence of Calmodulin",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7UA1",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.090602482387095,
+  "OO_range": [
+   5.090116501613713,
+   5.090977705706442
+  ],
+  "B_site": 56.815000000000005,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.99,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state in the presence of ARM210",
+  "ligands": [
+   "ATP",
+   "KVR"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7U9Z",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 3.5822405150084116,
+  "OO_range": [
+   3.5817012717422476,
+   3.5827465721147447
+  ],
+  "B_site": 59.2825,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.7603214788441144,
+   3.400509859628029
+  ],
+  "B": [
+   2.393843185340412,
+   3.639489377381522
+  ],
+  "T": 2.413736708765552,
+  "Q": 4.138261341879661,
+  "class": "both glutamates hold the ion",
+  "organism": "Homo sapiens",
+  "resolution": 3.29,
+  "state": "open",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the open state",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7U9X",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.226640313517445,
+  "OO_range": [
+   4.226261823408479,
+   4.2272026211195515
+  ],
+  "B_site": 49.803749999999994,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.58,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2-R2474S in the closed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7U9T",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 6.085777249106437,
+  "OO_range": [
+   6.085563737239133,
+   6.086000575090348
+  ],
+  "B_site": 49.9275,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 2.68,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2 in the closed state in the presence of Calmodulin",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7U9R",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 6.192267542456955,
+  "OO_range": [
+   6.191740708395359,
+   6.192861051242782
+  ],
+  "B_site": 112.16,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   5.2584621286943465,
+   6.165883828047539
+  ],
+  "B": [
+   1.708463895293602,
+   3.3495110410494
+  ],
+  "T": 3.331834475148346,
+  "Q": 3.2765209245944433,
+  "class": "ion on B/T side, A released",
+  "organism": "Homo sapiens",
+  "resolution": 3.69,
+  "state": "open",
+  "title": "Structure of PKA phosphorylated human RyR2 in the open state",
+  "ligands": [
+   "ATP",
+   "CA",
+   "XAN"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "7U9Q",
+  "numbering": [
+   3848,
+   3922,
+   4931
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 6.017892098543681,
+  "OO_range": [
+   6.017549085798964,
+   6.0186379688430955
+  ],
+  "B_site": 74.4375,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Homo sapiens",
+  "resolution": 3.11,
+  "state": "closed",
+  "title": "Structure of PKA phosphorylated human RyR2 in the closed state",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Sci Adv 2022: Structural analyses of human ryanodine receptor type 2 channels reveal the mechanisms for sudden cardiac death and treatment.",
+  "released": "2022-08-03"
+ },
+ {
+  "id": "6WOU",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.393658764757511,
+  "OO_range": [
+   4.385568834256282,
+   4.413928635580775
+  ],
+  "B_site": 25.207978750000002,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 3.27,
+  "state": "?",
+  "title": "Cryo-EM structure of recombinant mouse Ryanodine Receptor type 2 mutant R176Q in complex with FKBP12.6 in nanodisc",
+  "ligands": [],
+  "citation": "Sci Adv 2020: Structural mechanism of two gain-of-function cardiac and skeletal RyR mutations at an equivalent site by cryo-EM.",
+  "released": "2020-08-05"
+ },
+ {
+  "id": "6JRS",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.8816027657972514,
+  "OO_range": [
+   2.881590533021652,
+   2.881614998572851
+  ],
+  "B_site": 19.77,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   3.9718677910205544,
+   4.052903167550543
+  ],
+  "B": [
+   2.4364799692068875,
+   3.7281387089148197
+  ],
+  "T": 2.5630967597810166,
+  "Q": 3.275329105589653,
+  "class": "ion on B/T side, A released",
+  "organism": "Sus scrofa",
+  "resolution": 3.7,
+  "state": "?",
+  "title": "Structure of RyR2 (*F/A/C/L-Ca2+/Ca2+-CaM dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JRR",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.826758256213326,
+  "OO_range": [
+   2.82669789684002,
+   2.826939334333175
+  ],
+  "B_site": 36.595,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.511266559231369,
+   2.5630500773684597
+  ],
+  "B": [
+   2.4967124383877253,
+   2.8337279333062266
+  ],
+  "T": 2.5013976546450145,
+  "Q": 3.3916142886431864,
+  "class": "both glutamates hold the ion",
+  "organism": "Sus scrofa",
+  "resolution": 3.9,
+  "state": "?",
+  "title": "Structure of RyR2 (*F/A/C/L-Ca2+ dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JIY",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.8844401482857265,
+  "OO_range": [
+   2.884135399040751,
+   2.884541731367401
+  ],
+  "B_site": 56.295,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.48394111297168,
+   2.486201474902142
+  ],
+  "B": [
+   2.463890114269996,
+   4.073187863800163
+  ],
+  "T": 2.5321183749347833,
+  "Q": 5.570238706140449,
+  "class": "both glutamates hold the ion",
+  "organism": "Sus scrofa",
+  "resolution": 3.9,
+  "state": "?",
+  "title": "Structure of RyR2 (F/A/C/H-Ca2+/Ca2+CaM dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JIU",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.8914700582096247,
+  "OO_range": [
+   2.890848664319861,
+   2.8919289410357245
+  ],
+  "B_site": 93.39,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.4927385009937346,
+   3.4866397145637604
+  ],
+  "B": [
+   2.486456278120044,
+   2.9648056350438976
+  ],
+  "T": 2.5037408012811557,
+  "Q": 5.066463588209097,
+  "class": "both glutamates hold the ion",
+  "organism": "Sus scrofa",
+  "resolution": 4.2,
+  "state": "?",
+  "title": "Structure of RyR2 (F/A/C/L-Ca2+/Ca2+CaM dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JII",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 5.719855733500883,
+  "OO_range": [
+   5.719330118116965,
+   5.720205765529782
+  ],
+  "B_site": 68.095,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   6.222409247271133,
+   6.944018288957243
+  ],
+  "B": [
+   2.5139882963893108,
+   3.5604731714185576
+  ],
+  "T": 2.4840680344950314,
+  "Q": 3.1224805806070277,
+  "class": "ion on B/T side, A released",
+  "organism": "Sus scrofa",
+  "resolution": 4.2,
+  "state": "?",
+  "title": "Structure of RyR2 (F/A/C/L-Ca2+/apo-CaM-M dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JI8",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.770918202759493,
+  "OO_range": [
+   4.770867426370184,
+   4.770968979148802
+  ],
+  "B_site": 42.305,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 3.6,
+  "state": "?",
+  "title": "Structure of RyR2 (F/apoCaM dataset)",
+  "ligands": [],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JI0",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.99189626026296,
+  "OO_range": [
+   2.99181917902804,
+   2.992127503967707
+  ],
+  "B_site": 54.125,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.523712192877098,
+   2.5310384106550523
+  ],
+  "B": [
+   2.5085120360278825,
+   3.657335121004257
+  ],
+  "T": 2.592238475025656,
+  "Q": 7.236997018181179,
+  "class": "both glutamates hold the ion",
+  "organism": "Sus scrofa",
+  "resolution": 4.2,
+  "state": "?",
+  "title": "Structure of RyR2 (F/A/C/Ca2+ dataset)",
+  "ligands": [
+   "ATP",
+   "CA",
+   "CFF"
+  ],
+  "citation": "Nature 2019: Modulation of cardiac ryanodine receptor 2 by calmodulin.",
+  "released": "2019-07-17"
+ },
+ {
+  "id": "6JHN",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 5.769964370841819,
+  "OO_range": [
+   5.769278897747957,
+   5.770275989933219
+  ],
+  "B_site": 188.07999999999998,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   5.543867242277723,
+   6.549275790687872
+  ],
+  "B": [
+   2.512360674773538,
+   3.5277251873658173
+  ],
+  "T": 2.4964118519195386,
+  "Q": 4.012514380573433,
+  "class": "ion on B/T side, A released",
+  "organism": "Sus scrofa",
+  "resolution": 4.5,
+  "state": "?",
+  "title": "Structure of RyR2 (F/C/Ca2+ dataset)",
+  "ligands": [
+   "CA",
+   "CFF"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators.",
+  "released": "2019-12-11"
+ },
+ {
+  "id": "6JH6",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.582230066983665,
+  "OO_range": [
+   4.581766253313254,
+   4.582677492470967
+  ],
+  "B_site": 152.69,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 4.8,
+  "state": "?",
+  "title": "Structure of RyR2 (F/A/Ca2+ dataset)",
+  "ligands": [
+   "ATP"
+  ],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators.",
+  "released": "2019-12-11"
+ },
+ {
+  "id": "6JGZ",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 3.2636536657545845,
+  "OO_range": [
+   3.2636491845785285,
+   3.2636551594799497
+  ],
+  "B_site": 132.365,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 4.6,
+  "state": "?",
+  "title": "Structure of RyR2 (F/P/Ca2+ dataset)",
+  "ligands": [],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators.",
+  "released": "2019-12-11"
+ },
+ {
+  "id": "6JG3",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 3.4453536268854905,
+  "OO_range": [
+   3.444979100081728,
+   3.4457219853029444
+  ],
+  "B_site": 138.52,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 6.1,
+  "state": "?",
+  "title": "Cryo-EM structure of RyR2 (Ca2+ alone dataset)",
+  "ligands": [],
+  "citation": "Proc.Natl.Acad.Sci.USA 2019: Molecular basis for allosteric regulation of the type 2 ryanodine receptor channel gating by key modulators.",
+  "released": "2019-12-11"
+ },
+ {
+  "id": "5GOA",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 3.8168021682401934,
+  "OO_range": [
+   3.812829002197721,
+   3.819430324014311
+  ],
+  "B_site": 112.334375,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 4.2,
+  "state": "open",
+  "title": "Cryo-EM structure of RyR2 in open state",
+  "ligands": [],
+  "citation": "Science 2016: Structural basis for the gating mechanism of the type 2 ryanodine receptor RyR2",
+  "released": "2016-10-05"
+ },
+ {
+  "id": "5GO9",
+  "numbering": [
+   3849,
+   3923,
+   4932
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 5.069378857414382,
+  "OO_range": [
+   5.069378857414369,
+   5.069378857414394
+  ],
+  "B_site": 115.3675,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Sus scrofa",
+  "resolution": 4.4,
+  "state": "closed",
+  "title": "Cryo-EM structure of RyR2 in closed state",
+  "ligands": [],
+  "citation": "Science 2016: Structural basis for the gating mechanism of the type 2 ryanodine receptor RyR2",
+  "released": "2016-10-05"
+ },
+ {
+  "id": "26IX",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.992988131472655,
+  "OO_range": [
+   4.992850388305246,
+   4.993125874640064
+  ],
+  "B_site": 131.06937499999998,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 2.65,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset, Local refinement of Core domain)",
+  "ligands": [
+   "A1MG7"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset, Local refinement of Core domain)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IW",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.6620224515350404,
+  "OO_range": [
+   2.6615117884390265,
+   2.662764165298912
+  ],
+  "B_site": 120.49625,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   3.0094563864405286,
+   3.3817911532575473
+  ],
+  "B": [
+   2.2878912220946077,
+   2.362297877064591
+  ],
+  "T": 3.184646592538404,
+  "Q": 3.7000215449099105,
+  "class": "ion nearby, loosely held",
+  "organism": "Mus musculus",
+  "resolution": 3.02,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "ligands": [
+   "A1MG7",
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IV",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.6838137920604344,
+  "OO_range": [
+   2.682791456673438,
+   2.684799247616102
+  ],
+  "B_site": 121.33937499999999,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.6594866495483513,
+   3.0410939798502565
+  ],
+  "B": [
+   2.3264028674408457,
+   2.5123598708535266
+  ],
+  "T": 2.3102299808682396,
+  "Q": 3.9525918180673654,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 2.64,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "ligands": [
+   "A1MG7",
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset, Local refinement of Core domain)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IU",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.571186904847531,
+  "OO_range": [
+   4.569011381032033,
+   4.572384388915681
+  ],
+  "B_site": 110.140625,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 2.58,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in the closed state (EGTA dataset, Local refinement of Core domain)",
+  "ligands": [],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the closed state (EGTA dataset, Local refinement of Core domain)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IT",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.74834757887316,
+  "OO_range": [
+   2.7474779343973066,
+   2.749061839973771
+  ],
+  "B_site": 91.225,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.4625043335236176,
+   2.904035006006701
+  ],
+  "B": [
+   2.334527972558964,
+   2.464246790175215
+  ],
+  "T": 2.2802136942585753,
+  "Q": 3.7602946756415934,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 2.46,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 in the open state (Ca2+ dataset, Local refinement of Core domain)",
+  "ligands": [
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in the open state (Ca2+ dataset, Local refinement of Core domain)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IS",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 0,
+  "OO": 4.28253072623711,
+  "OO_range": [
+   4.282368620284775,
+   4.283017044094061
+  ],
+  "B_site": 120.331875,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "class": "no ion modelled",
+  "organism": "Mus musculus",
+  "resolution": 2.9,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset)",
+  "ligands": [
+   "A1MG7"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (EGTA dataset)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IR",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.69908923262066,
+  "OO_range": [
+   2.6978964027553003,
+   2.7011869613190433
+  ],
+  "B_site": 146.864375,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.964584184428413,
+   3.4315544829134916
+  ],
+  "B": [
+   2.3184438447295426,
+   2.4516509919899576
+  ],
+  "T": 3.432781056538506,
+  "Q": 3.532284629283307,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 3.35,
+  "state": "closed",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset)",
+  "ligands": [
+   "A1MG7",
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the closed conformation (Ca2+ dataset)",
+  "released": "2026-11-04"
+ },
+ {
+  "id": "26IQ",
+  "numbering": [
+   3847,
+   3921,
+   4930
+  ],
+  "protomers": 4,
+  "protomers_with_ion": 4,
+  "OO": 2.6919794020831223,
+  "OO_range": [
+   2.690144605778688,
+   2.693701356869381
+  ],
+  "B_site": 118.24437499999999,
+  "waters_at_site": 0.0,
+  "waters_total": 0,
+  "ion": "CA",
+  "A": [
+   2.4898521714046815,
+   2.6288327831985736
+  ],
+  "B": [
+   2.6002002716734265,
+   3.0465679321185957
+  ],
+  "T": 2.3720701881487667,
+  "Q": 4.07478722890249,
+  "class": "both glutamates hold the ion",
+  "organism": "Mus musculus",
+  "resolution": 2.89,
+  "state": "open",
+  "title": "Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset)",
+  "ligands": [
+   "A1MG7",
+   "CA"
+  ],
+  "citation": "To Be Published None: Structure of recombinant RyR2 in complex with Ryanozole in the open conformation (Ca2+ dataset)",
+  "released": "2026-11-04"
+ }
+]

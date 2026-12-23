@@ -1,0 +1,478 @@
+[
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "CB",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      284.507,
+      237.367,
+      224.672
+    ],
+    "source_id": "3818",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HB2",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      284.947382160657,
+      238.21131935268517,
+      225.2013992693755
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HB3",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      285.1071117872939,
+      236.48131612258382,
+      224.88203510580664
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "CG",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      284.597,
+      237.676,
+      223.179
+    ],
+    "source_id": "3819",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HG2",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      284.2677654874997,
+      236.81146435026744,
+      222.6027441895895
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HG3",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      285.64901648667524,
+      237.84107818712158,
+      222.93112929350877
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "CD",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      283.786,
+      238.891,
+      222.776
+    ],
+    "source_id": "3820",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "OE1",
+    "resname": "GLU",
+    "element": "O",
+    "xyz": [
+      282.553,
+      238.764,
+      222.639
+    ],
+    "source_id": "3821",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "OE2",
+    "resname": "GLU",
+    "element": "O",
+    "xyz": [
+      284.381,
+      239.975,
+      222.604
+    ],
+    "source_id": "3822",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HCAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      283.5002641369701,
+      237.22318059099572,
+      225.06429947703643
+    ],
+    "source_id": null,
+    "provenance": "link H along native CB-CA bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "CB",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      281.682,
+      241.605,
+      227.242
+    ],
+    "source_id": "5005",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "HB2",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      282.07411648881805,
+      241.4205038164078,
+      228.243822899309
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "HB3",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      282.24892836142675,
+      242.427591335956,
+      226.8101309995771
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "CG",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      281.916,
+      240.386,
+      226.373
+    ],
+    "source_id": "5006",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "HG2",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      281.25502600513096,
+      239.58336115338176,
+      226.6975631020391
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "HG3",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      282.9418410166028,
+      240.0509845133001,
+      226.52040470952835
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "CD",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      281.722,
+      240.677,
+      224.896
+    ],
+    "source_id": "5007",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "OE1",
+    "resname": "GLU",
+    "element": "O",
+    "xyz": [
+      282.432,
+      241.555,
+      224.361
+    ],
+    "source_id": "5008",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "OE2",
+    "resname": "GLU",
+    "element": "O",
+    "xyz": [
+      280.849,
+      240.04,
+      224.273
+    ],
+    "source_id": "5009",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3921,
+    "name": "HCAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      280.63608807204884,
+      241.90505670064175,
+      227.30629786442321
+    ],
+    "source_id": null,
+    "provenance": "link H along native CB-CA bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "CA",
+    "resname": "THR",
+    "element": "C",
+    "xyz": [
+      283.34,
+      239.635,
+      218.442
+    ],
+    "source_id": "16253",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "HA",
+    "resname": "THR",
+    "element": "H",
+    "xyz": [
+      282.9139804908801,
+      238.81739987967418,
+      219.0245802428001
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "C",
+    "resname": "THR",
+    "element": "C",
+    "xyz": [
+      282.571,
+      240.899,
+      218.799
+    ],
+    "source_id": "16254",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "O",
+    "resname": "THR",
+    "element": "O",
+    "xyz": [
+      282.208,
+      241.079,
+      219.967
+    ],
+    "source_id": "16255",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "N",
+    "resname": "GLU",
+    "element": "N",
+    "xyz": [
+      282.316,
+      241.774,
+      217.829
+    ],
+    "source_id": "16266",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "H",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      282.54753671274216,
+      241.52756816822065,
+      216.87174916613634
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "CA",
+    "resname": "GLU",
+    "element": "C",
+    "xyz": [
+      281.586,
+      243.012,
+      218.056
+    ],
+    "source_id": "16267",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "HA",
+    "resname": "GLU",
+    "element": "H",
+    "xyz": [
+      281.7459027803797,
+      243.35883772781511,
+      219.0752586785882
+    ],
+    "source_id": null,
+    "provenance": "modeled hydrogen, AMBER hydrogen-only minimization"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "HN_CAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      283.2644756487581,
+      239.3874895023657,
+      217.38316355090586
+    ],
+    "source_id": null,
+    "provenance": "link H along native CA-N bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 4930,
+    "name": "HB_CAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      284.3846690969004,
+      239.75702077566254,
+      218.7281422867876
+    ],
+    "source_id": null,
+    "provenance": "link H along native CA-CB bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "HC_CAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      280.508953699233,
+      242.9024334547757,
+      217.9292465457209
+    ],
+    "source_id": null,
+    "provenance": "link H along native CA-C bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 4931,
+    "name": "HB_CAP",
+    "resname": "CAP",
+    "element": "H",
+    "xyz": [
+      281.9483818209774,
+      243.7880239388316,
+      217.38178470635455
+    ],
+    "source_id": null,
+    "provenance": "link H along native CA-CB bond, 1.09 A"
+  },
+  {
+    "chain": "A",
+    "resnum": 5002,
+    "name": "CA",
+    "resname": "CA",
+    "element": "Ca",
+    "xyz": [
+      281.637,
+      241.223,
+      222.2
+    ],
+    "source_id": "67206",
+    "provenance": "deposited heavy atom, no relaxation"
+  },
+  {
+    "chain": "A",
+    "resnum": 3847,
+    "name": "HTRANS",
+    "resname": "GLH",
+    "element": "H",
+    "xyz": [
+      281.701,
+      239.402,
+      223.45600000000002
+    ],
+    "source_id": null,
+    "provenance": "one explicitly assumed transferring proton; not experimentally located"
+  }
+]

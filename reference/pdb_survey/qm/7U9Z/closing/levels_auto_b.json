@@ -1,0 +1,1432 @@
+{
+ "structure": "7U9Z",
+ "distances": [
+  {
+   "R_A": 3.0,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.19020619799605326,
+       "E_kcal_mol": 0.0
+      },
+      {
+       "s_A": 1.2264041423029106,
+       "E_kcal_mol": 6.777080997591838
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 21.358262350666337,
+     "H": {
+      "levels_kcal_mol": [
+       4.215949818259105,
+       10.598038575146347,
+       12.002002474153414
+      ],
+      "share_on_E3848": 1.0324364156052739e-07,
+      "splitting_cm1": 2232.1674531650974,
+      "top_above_ground_kcal_mol": 17.14231253240723
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.947446156409569,
+       8.550723648280837,
+       9.441395265399478
+      ],
+      "share_on_E3848": 9.774387588977363e-11,
+      "splitting_cm1": 1959.774319169435,
+      "top_above_ground_kcal_mol": 18.410816194256768
+     },
+     "level_of_theory": "svp"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.2129173858164738,
+       "E_kcal_mol": 12.54429088323377
+      },
+      {
+       "s_A": 1.243437533168207,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 24.247138829086907,
+     "H": {
+      "levels_kcal_mol": [
+       4.32300929480698,
+       12.371867517125793,
+       16.17126512445975
+      ],
+      "share_on_E3848": 0.9999999875161922,
+      "splitting_cm1": 2815.1284075471167,
+      "top_above_ground_kcal_mol": 19.924129534279928
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.974128705332987,
+       8.69050760648679,
+       14.0940672919387
+      ],
+      "share_on_E3848": 0.9999999999953938,
+      "splitting_cm1": 1999.3321025730484,
+      "top_above_ground_kcal_mol": 21.27301012375392
+     },
+     "level_of_theory": "svp"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.24982306602467164,
+       "E_kcal_mol": 31.65987534238957
+      },
+      {
+       "s_A": 1.2547931270784645,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 35.61159859225154,
+     "H": {
+      "levels_kcal_mol": [
+       4.717999396962114,
+       13.682263856288046,
+       22.032169951940887
+      ],
+      "share_on_E3848": 0.9999999999975326,
+      "splitting_cm1": 3135.2963159715414,
+      "top_above_ground_kcal_mol": 30.893599195289426
+     },
+     "D": {
+      "levels_kcal_mol": [
+       3.213014480425045,
+       9.489345180452801,
+       15.602897135308012
+      ],
+      "share_on_E3848": 0.9999999999999999,
+      "splitting_cm1": 2195.1780439882077,
+      "top_above_ground_kcal_mol": 32.398584111826494
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 2.0158135168020066,
+     "H_to_E3922_A": 1.0067952898319943
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 0.990194347007631,
+     "H_to_E3922_A": 2.0539066679251605
+    }
+   },
+   "level_of_theory": "svp",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.0,
+    "classical_product_kcal_mol": -12.800920377019793,
+    "classical_barrier_kcal_mol": 16.42950863169972,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 4.215949818259105,
+     "ground_at_lambda1_kcal_mol": -8.08292098005768,
+     "share_on_E3848_at_lambda0": 1.0324364156052739e-07,
+     "share_on_E3848_at_lambda1": 0.9999999999975325,
+     "lambda_of_equal_sharing": 0.17497653032054133,
+     "share_on_E3848_at_equal_sharing": 0.4999999928963732,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.3907387329963967,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.021198243484832346
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 17.799582356470637,
+     "levels_at_equal_sharing_kcal_mol": [
+      4.033390486729331,
+      4.033526700572111,
+      11.315922117209993
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 13.766191869741306,
+     "splitting_at_equal_sharing_cm1": 0.04764147258130833
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 2.947446156409569,
+     "ground_at_lambda1_kcal_mol": -9.587905896594748,
+     "share_on_E3848_at_lambda0": 9.774387588977363e-11,
+     "share_on_E3848_at_lambda1": 0.9999999999999999,
+     "lambda_of_equal_sharing": 0.17425443218586684,
+     "share_on_E3848_at_equal_sharing": 0.5000289120805135,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.45270103379152715,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.049113656394183636
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 17.813827462145127,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.8316143999109045,
+      2.8316147876903415,
+      8.093500499147922
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 14.982213062234223,
+     "splitting_at_equal_sharing_cm1": 0.0001356277969898656
+    }
+   }
+  },
+  {
+   "R_A": 2.9,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.20256035285054969,
+       "E_kcal_mol": 0.0
+      },
+      {
+       "s_A": 1.1075053058452131,
+       "E_kcal_mol": 4.86302561708726
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 15.506805233075283,
+     "H": {
+      "levels_kcal_mol": [
+       3.943450504099019,
+       8.416462340392172,
+       10.974842380848713
+      ],
+      "share_on_E3848": 7.364516084392645e-06,
+      "splitting_cm1": 1564.458254802712,
+      "top_above_ground_kcal_mol": 11.563354728976265
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.7777467243140563,
+       7.372703892062418,
+       7.954743950162083
+      ],
+      "share_on_E3848": 3.879290623544091e-08,
+      "splitting_cm1": 1607.1092442058282,
+      "top_above_ground_kcal_mol": 12.729058508761227
+     },
+     "level_of_theory": "svp"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.22623623824866618,
+       "E_kcal_mol": 11.732536642346531
+      },
+      {
+       "s_A": 1.1259198833770827,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 19.167522830539383,
+     "H": {
+      "levels_kcal_mol": [
+       4.105618432397023,
+       11.613075177068822,
+       14.98690290376544
+      ],
+      "share_on_E3848": 0.9999995233784472,
+      "splitting_cm1": 2625.770533732685,
+      "top_above_ground_kcal_mol": 15.06190439814236
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.856207599164918,
+       8.268610315280966,
+       13.225177265238017
+      ],
+      "share_on_E3848": 0.999999999186778,
+      "splitting_cm1": 1893.0149119751684,
+      "top_above_ground_kcal_mol": 16.311315231374465
+     },
+     "level_of_theory": "svp"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.2735880090448934,
+       "E_kcal_mol": 27.872395297512412
+      },
+      {
+       "s_A": 1.1417038069758052,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 29.443301943247207,
+     "H": {
+      "levels_kcal_mol": [
+       4.52592876390554,
+       13.057779159280472,
+       20.799261812935583
+      ],
+      "share_on_E3848": 0.9999999998368551,
+      "splitting_cm1": 2984.0573350343593,
+      "top_above_ground_kcal_mol": 24.917373179341666
+     },
+     "D": {
+      "levels_kcal_mol": [
+       3.1152426328044385,
+       9.14217586396262,
+       14.908103306079283
+      ],
+      "share_on_E3848": 0.9999999999999903,
+      "splitting_cm1": 2107.95003226373,
+      "top_above_ground_kcal_mol": 26.328059310442768
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.905052532489537,
+     "H_to_E3922_A": 1.0157044318981074
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 0.9951304286154491,
+     "H_to_E3922_A": 1.9405483731261695
+    }
+   },
+   "level_of_theory": "svp",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.0,
+    "classical_product_kcal_mol": -12.081348930252716,
+    "classical_barrier_kcal_mol": 11.331306916545145,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 3.943450504099019,
+     "ground_at_lambda1_kcal_mol": -7.555420166347176,
+     "share_on_E3848_at_lambda0": 7.364516084392645e-06,
+     "share_on_E3848_at_lambda1": 0.9999999998368552,
+     "lambda_of_equal_sharing": 0.14481923963870486,
+     "share_on_E3848_at_equal_sharing": 0.49999999618934443,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.12875641288701445,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.04082880320493132
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 12.979615576914512,
+     "levels_at_equal_sharing_kcal_mol": [
+      3.772461659857072,
+      3.77563017164357,
+      10.15496765403077
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 9.20715391705744,
+     "splitting_at_equal_sharing_cm1": 1.1082028398866532
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 2.7777467243140563,
+     "ground_at_lambda1_kcal_mol": -8.966106297448277,
+     "share_on_E3848_at_lambda0": 3.879290623544091e-08,
+     "share_on_E3848_at_lambda1": 0.99999999999999,
+     "lambda_of_equal_sharing": 0.14464766846504523,
+     "share_on_E3848_at_equal_sharing": 0.500000232808447,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.1905914938542992,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.04654123983345926
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 12.982518716948107,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.6693544224835932,
+      2.669394157710485,
+      7.510019094566815
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 10.313164294464514,
+     "splitting_at_equal_sharing_cm1": 0.01389759428158868
+    }
+   }
+  },
+  {
+   "R_A": 2.8,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.20849598724995397,
+       "E_kcal_mol": 0.0
+      },
+      {
+       "s_A": 0.9964168692991986,
+       "E_kcal_mol": 3.0512512371642515
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 10.685036332230084,
+     "H": {
+      "levels_kcal_mol": [
+       3.6221259478479624,
+       6.336275656241924,
+       9.599384302040562
+      ],
+      "share_on_E3848": 0.00028981733907394025,
+      "splitting_cm1": 949.2874312593299,
+      "top_above_ground_kcal_mol": 7.062910384382121
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.5690126983681694,
+       5.395067891222425,
+       7.211174470721744
+      ],
+      "share_on_E3848": 5.675946984418106e-06,
+      "splitting_cm1": 988.4269339767401,
+      "top_above_ground_kcal_mol": 8.116023633861914
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 17 points"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.23758845058715689,
+       "E_kcal_mol": 10.23723656265065
+      },
+      {
+       "s_A": 1.0182362168021009,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 14.661690176930279,
+     "H": {
+      "levels_kcal_mol": [
+       3.888439237838611,
+       10.771652123890817,
+       13.043268353678286
+      ],
+      "share_on_E3848": 0.9999882016492354,
+      "splitting_cm1": 2407.4381229611895,
+      "top_above_ground_kcal_mol": 10.773250939091668
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.7214885990833864,
+       7.792347823851742,
+       12.179337555659004
+      ],
+      "share_on_E3848": 0.9999999276055148,
+      "splitting_cm1": 1773.5583681588562,
+      "top_above_ground_kcal_mol": 11.940201577846892
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 17 points"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.30062212115109843,
+       "E_kcal_mol": 23.46721084683668
+      },
+      {
+       "s_A": 1.032782448470709,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 23.77155669487547,
+     "H": {
+      "levels_kcal_mol": [
+       4.353700471459888,
+       12.435036976705305,
+       19.43648143426981
+      ],
+      "share_on_E3848": 0.9999999941586488,
+      "splitting_cm1": 2826.487849392111,
+      "top_above_ground_kcal_mol": 19.417856223415583
+     },
+     "D": {
+      "levels_kcal_mol": [
+       3.011221749940887,
+       8.776813108939677,
+       14.176455817651004
+      ],
+      "share_on_E3848": 0.9999999999984802,
+      "splitting_cm1": 2016.5444057666218,
+      "top_above_ground_kcal_mol": 20.760334944934584
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 17 points of the lambda 0.50 frame"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.7919151952910164,
+     "H_to_E3922_A": 1.0262407832867677
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0010666243376647,
+     "H_to_E3922_A": 1.8283891828955532
+    }
+   },
+   "level_of_theory": "svp + tzvp correction from 9 of 17 points; svp + tzvp correction from 9 of 17 points of the lambda 0.50 frame",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.0,
+    "classical_product_kcal_mol": -10.771624415297993,
+    "classical_barrier_kcal_mol": 7.40096505661495,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 3.6221259478479624,
+     "ground_at_lambda1_kcal_mol": -6.417923943838105,
+     "share_on_E3848_at_lambda0": 0.00028981733907394025,
+     "share_on_E3848_at_lambda1": 0.9999999941586489,
+     "lambda_of_equal_sharing": 0.11471210552437244,
+     "share_on_E3848_at_equal_sharing": 0.500000000112052,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.03072329959832132
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 9.112256842898205,
+     "levels_at_equal_sharing_kcal_mol": [
+      3.4565658720675856,
+      3.492726790602319,
+      8.56108924455475
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 5.655690970830619,
+     "splitting_at_equal_sharing_cm1": 12.647462062115665
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 2.5690126983681694,
+     "ground_at_lambda1_kcal_mol": -7.760402665357105,
+     "share_on_E3848_at_lambda0": 5.675946984418106e-06,
+     "share_on_E3848_at_lambda1": 0.9999999999984803,
+     "lambda_of_equal_sharing": 0.11461255197320042,
+     "share_on_E3848_at_equal_sharing": 0.4999999967952868,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.03335502278059721
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 9.113591831061058,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.474720709142275,
+      2.4762136322679,
+      6.7706195551436394
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 6.638871121918783,
+     "splitting_at_equal_sharing_cm1": 0.5221573278028517
+    }
+   },
+   "across_the_path": {
+    "H": {
+     "path_overstates_barrier_kcal_mol": 0.23804719564706053,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.2013714731889884,
+     "net_change_of_top_above_ground_kcal_mol": -0.03667572245807213
+    },
+    "D": {
+     "path_overstates_barrier_kcal_mol": 0.23804719564706053,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.14244626733454302,
+     "net_change_of_top_above_ground_kcal_mol": -0.09560092831251751
+    }
+   }
+  },
+  {
+   "R_A": 2.75,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.22534535651208648,
+       "E_kcal_mol": 0.0
+      },
+      {
+       "s_A": 0.9315823501169761,
+       "E_kcal_mol": 1.5643594920402393
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 7.376905892393552,
+     "H": {
+      "levels_kcal_mol": [
+       3.2770570995053276,
+       4.5930334001313895,
+       8.00180542259477
+      ],
+      "share_on_E3848": 0.005691040181701422,
+      "splitting_cm1": 460.26929102546825,
+      "top_above_ground_kcal_mol": 4.099848792888224
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.359415386687033,
+       3.7537418662104756,
+       6.32626394124236
+      ],
+      "share_on_E3848": 0.0001909178484125273,
+      "splitting_cm1": 487.6726578457217,
+      "top_above_ground_kcal_mol": 5.017490505706519
+     },
+     "level_of_theory": "svp"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.26019257659128353,
+       "E_kcal_mol": 10.26155816973187
+      },
+      {
+       "s_A": 0.9548138301697993,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 12.431293108384125,
+     "H": {
+      "levels_kcal_mol": [
+       3.7109457955230027,
+       10.076304745860398,
+       12.521347462316044
+      ],
+      "share_on_E3848": 0.9999514451977453,
+      "splitting_cm1": 2226.316119675256,
+      "top_above_ground_kcal_mol": 8.720347312861122
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.6205616844817996,
+       7.419797355309129,
+       11.316032578703016
+      ],
+      "share_on_E3848": 0.9999994697013813,
+      "splitting_cm1": 1678.5566720502125,
+      "top_above_ground_kcal_mol": 9.810731423902325
+     },
+     "level_of_theory": "svp"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.971075866206762,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       4.189979691058397,
+       11.87275358370971,
+       18.28364973166026
+      ],
+      "share_on_E3848": 0.9999462429034054,
+      "splitting_cm1": 2687.0885828242594,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.9239413402974606,
+       8.463315736153163,
+       13.541845438419841
+      ],
+      "share_on_E3848": 0.9999991071273197,
+      "splitting_cm1": 1937.4238918225112,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.7321711770123376,
+     "H_to_E3922_A": 1.0355961113741508
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0041739685549327,
+     "H_to_E3922_A": 1.7727046497965044
+    }
+   },
+   "level_of_theory": "svp",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.0,
+    "classical_product_kcal_mol": -10.631783745484427,
+    "classical_barrier_kcal_mol": 4.813269905978814,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 3.2770570995053276,
+     "ground_at_lambda1_kcal_mol": -6.441804054426029,
+     "share_on_E3848_at_lambda0": 0.005691040181701422,
+     "share_on_E3848_at_lambda1": 0.9999462429034054,
+     "lambda_of_equal_sharing": 0.06385785044356906,
+     "share_on_E3848_at_equal_sharing": 0.5000000000115981,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.04381962912157178
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 6.598351265885867,
+     "levels_at_equal_sharing_kcal_mol": [
+      3.104115276131779,
+      3.2538256659172475,
+      7.306656234432012
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 3.4942359897540882,
+     "splitting_at_equal_sharing_cm1": 52.36195737941656
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 2.359415386687033,
+     "ground_at_lambda1_kcal_mol": -7.707842405186966,
+     "share_on_E3848_at_lambda0": 0.0001909178484125273,
+     "share_on_E3848_at_lambda1": 0.9999991071273195,
+     "lambda_of_equal_sharing": 0.06406889040287295,
+     "share_on_E3848_at_equal_sharing": 0.49999999977361864,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.03879510355181992
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 6.5958212348632514,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.288655804353766,
+      2.302173406467773,
+      5.837928684311919
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 4.307165430509485,
+     "splitting_at_equal_sharing_cm1": 4.727848927384475
+    }
+   }
+  },
+  {
+   "R_A": 2.7,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.2307902434635116,
+       "E_kcal_mol": 0.0
+      },
+      {
+       "s_A": 0.8765590977700681,
+       "E_kcal_mol": 0.8716020847205073
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 5.618497545598075,
+     "H": {
+      "levels_kcal_mol": [
+       3.007747573661618,
+       3.7810511729912832,
+       7.185191132477485
+      ],
+      "share_on_E3848": 0.05442769686177934,
+      "splitting_cm1": 270.4668003835471,
+      "top_above_ground_kcal_mol": 2.610749971936457
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.2055155291454867,
+       2.966597761842422,
+       5.551189518650062
+      ],
+      "share_on_E3848": 0.0021546829936825345,
+      "splitting_cm1": 266.19231629691666,
+      "top_above_ground_kcal_mol": 3.412982016452588
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 16 points"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.2707347086783358,
+       "E_kcal_mol": 9.209089950774796
+      },
+      {
+       "s_A": 0.9009696042901996,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 10.518166572321206,
+     "H": {
+      "levels_kcal_mol": [
+       3.5788388981018215,
+       9.425166166387498,
+       11.466556145111099
+      ],
+      "share_on_E3848": 0.9998024775785588,
+      "splitting_cm1": 2044.7821937192568,
+      "top_above_ground_kcal_mol": 6.939327674219385
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.5354125682497397,
+       7.095183041295968,
+       10.28283212648239
+      ],
+      "share_on_E3848": 0.9999963250812116,
+      "splitting_cm1": 1594.8025218002836,
+      "top_above_ground_kcal_mol": 7.982754004071467
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 16 points"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.918722699941264,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       4.079814722761512,
+       11.451808535843156,
+       17.269971800385974
+      ],
+      "share_on_E3848": 0.9997937389284952,
+      "splitting_cm1": 2578.3916960943707,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.850692511186935,
+       8.211630511563271,
+       13.02121154521592
+      ],
+      "share_on_E3848": 0.999994076313629,
+      "splitting_cm1": 1875.0148703216255,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp + tzvp correction from 9 of 16 points of the lambda 0.50 frame"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.668982914541868,
+     "H_to_E3922_A": 1.045668360943779
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0084224217678592,
+     "H_to_E3922_A": 1.7157099656790669
+    }
+   },
+   "level_of_theory": "svp + tzvp correction from 9 of 16 points; svp + tzvp correction from 9 of 16 points of the lambda 0.50 frame",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.0,
+    "classical_product_kcal_mol": -9.677003038814291,
+    "classical_barrier_kcal_mol": 3.4013185045914724,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 3.007747573661618,
+     "ground_at_lambda1_kcal_mol": -5.5971883160527796,
+     "share_on_E3848_at_lambda0": 0.05442769686177934,
+     "share_on_E3848_at_lambda1": 0.9997937389284954,
+     "lambda_of_equal_sharing": 0.04253622977909344,
+     "share_on_E3848_at_equal_sharing": 0.49999999998503375,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.018604939337819815
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 5.181867651292123,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.8046844011405483,
+      3.134786357055418,
+      6.769673263654113
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 2.3771832501515746,
+     "splitting_at_equal_sharing_cm1": 115.45480959100531
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 2.2055155291454867,
+     "ground_at_lambda1_kcal_mol": -6.826310527627356,
+     "share_on_E3848_at_lambda0": 0.0021546829936825345,
+     "share_on_E3848_at_lambda1": 0.9999940763136292,
+     "lambda_of_equal_sharing": 0.04250838645141354,
+     "share_on_E3848_at_equal_sharing": 0.49999999990890054,
+     "energy_to_reach_equal_sharing_kcal_mol": 0.0,
+     "double_well_at_equal_sharing": true,
+     "wells_at_equal_sharing_kcal_mol": [
+      0.0,
+      0.019163928809575737
+     ],
+     "barrier_top_at_equal_sharing_kcal_mol": 5.182149638305418,
+     "levels_at_equal_sharing_kcal_mol": [
+      2.136316047864966,
+      2.184554383275099,
+      5.174497870379128
+     ],
+     "top_above_ground_at_equal_sharing_kcal_mol": 3.045833590440452,
+     "splitting_at_equal_sharing_cm1": 16.87159900137107
+    }
+   },
+   "across_the_path": {
+    "H": {
+     "path_overstates_barrier_kcal_mol": 0.17884561352167605,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.38557015630475355,
+     "net_change_of_top_above_ground_kcal_mol": 0.2067245427830775
+    },
+    "D": {
+     "path_overstates_barrier_kcal_mol": 0.17884561352167605,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.2727448366515284,
+     "net_change_of_top_above_ground_kcal_mol": 0.09389922312985233
+    }
+   }
+  },
+  {
+   "R_A": 2.65,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.2541237038036297,
+       "E_kcal_mol": 0.4500790318707004
+      },
+      {
+       "s_A": 0.8110781546399181,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 3.4375599764753133,
+     "H": {
+      "levels_kcal_mol": [
+       2.3562264491338283,
+       3.255387869896367,
+       6.561983564170077
+      ],
+      "share_on_E3848": 0.6937126988575448,
+      "splitting_cm1": 314.4862027188018,
+      "top_above_ground_kcal_mol": 1.081333527341485
+     },
+     "D": {
+      "levels_kcal_mol": [
+       1.8685612123226747,
+       2.325215127901174,
+       4.5169696973171085
+      ],
+      "share_on_E3848": 0.9199635261907412,
+      "splitting_cm1": 159.71699024315808,
+      "top_above_ground_kcal_mol": 1.5689987641526386
+     },
+     "level_of_theory": "svp"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.3218900248179248,
+       "E_kcal_mol": 8.794220780371688
+      },
+      {
+       "s_A": 0.838608222551962,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 8.865487163420767,
+     "H": {
+      "levels_kcal_mol": [
+       3.3744478282751516,
+       8.609251364017837,
+       11.177354968269356
+      ],
+      "share_on_E3848": 0.9996551281634015,
+      "splitting_cm1": 1830.8987106436828,
+      "top_above_ground_kcal_mol": 5.491039335145615
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.411390206660144,
+       6.628206310910173,
+       9.348597816308029
+      ],
+      "share_on_E3848": 0.9999919509608458,
+      "splitting_cm1": 1474.8525165419687,
+      "top_above_ground_kcal_mol": 6.454096956760623
+     },
+     "level_of_theory": "svp"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.8555498028055533,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.9000953873619437,
+       10.808225577115081,
+       16.035415774793364
+      ],
+      "share_on_E3848": 0.9990400767576063,
+      "splitting_cm1": 2416.1530745171085,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.7476913487771526,
+       7.842224824009463,
+       12.276747238473035
+      ],
+      "share_on_E3848": 0.9999456797990028,
+      "splitting_cm1": 1781.8385556298767,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.6036996261913348,
+     "H_to_E3922_A": 1.0596536810744914
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.013435773389659,
+     "H_to_E3922_A": 1.657696972181352
+    }
+   },
+   "level_of_theory": "svp",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 0.4500790318707004,
+    "classical_product_kcal_mol": -8.877183513366617,
+    "classical_barrier_kcal_mol": 1.5407694603782147,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 2.3562264491338283,
+     "ground_at_lambda1_kcal_mol": -4.9770881260046735,
+     "share_on_E3848_at_lambda0": 0.6937126988575448,
+     "share_on_E3848_at_lambda1": 0.9990400767576063,
+     "lambda_of_equal_sharing": null
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 1.8685612123226747,
+     "ground_at_lambda1_kcal_mol": -6.129492164589465,
+     "share_on_E3848_at_lambda0": 0.9199635261907412,
+     "share_on_E3848_at_lambda1": 0.9999456797990028,
+     "lambda_of_equal_sharing": null
+    }
+   }
+  },
+  {
+   "R_A": 2.6,
+   "frames": {
+    "0.00": {
+     "wells": [
+      {
+       "s_A": 0.2698094034641439,
+       "E_kcal_mol": 1.5226954161189497
+      },
+      {
+       "s_A": 0.7550636290974176,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": true,
+     "barrier_top_kcal_mol": 2.941092084744014,
+     "H": {
+      "levels_kcal_mol": [
+       2.299895438714884,
+       3.965226809028536,
+       7.255563213839196
+      ],
+      "share_on_E3848": 0.8291001331255403,
+      "splitting_cm1": 582.4579734240513,
+      "top_above_ground_kcal_mol": 0.6411966460291296
+     },
+     "D": {
+      "levels_kcal_mol": [
+       1.7856659641256556,
+       3.023212470463477,
+       4.828026764560491
+      ],
+      "share_on_E3848": 0.9543699794793448,
+      "splitting_cm1": 432.8380783241847,
+      "top_above_ground_kcal_mol": 1.1554261206183583
+     },
+     "level_of_theory": "svp + tzvp correction from 8 of 14 points"
+    },
+    "0.50": {
+     "wells": [
+      {
+       "s_A": 0.7812391682394295,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.21771069127135,
+       7.976099331164733,
+       10.905237969011068
+      ],
+      "share_on_E3848": 0.9848456979106994,
+      "splitting_cm1": 1664.2702187459101,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.3116463106125593,
+       6.2254032253986225,
+       8.632666515070014
+      ],
+      "share_on_E3848": 0.9976948478597156,
+      "splitting_cm1": 1368.8560497309995,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp + tzvp correction from 8 of 14 points"
+    },
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.7993606953377678,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.7433698644163087,
+       10.217444016248919,
+       14.945338046178222
+      ],
+      "share_on_E3848": 0.9968239631890635,
+      "splitting_cm1": 2264.3398049742145,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.6456225984729826,
+       7.48588431160897,
+       11.545687976060435
+      ],
+      "share_on_E3848": 0.9997042996626292,
+      "splitting_cm1": 1692.9057354778772,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp + tzvp correction from 8 of 14 points of the lambda 0.50 frame"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.5272533393619658,
+     "H_to_E3922_A": 1.0855525787318725
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0200925180760685,
+     "H_to_E3922_A": 1.5972664918834578
+    }
+   },
+   "level_of_theory": "svp + tzvp correction from 8 of 14 points; svp + tzvp correction from 8 of 14 points of the lambda 0.50 frame",
+   "crossing": {
+    "frames_used": [
+     0.0,
+     0.5,
+     1.0
+    ],
+    "reference": "lowest point of the lambda = 0 frame",
+    "classical_reactant_kcal_mol": 1.5226954161189497,
+    "classical_product_kcal_mol": -6.641742225852795,
+    "classical_barrier_kcal_mol": 0.634421952534467,
+    "H": {
+     "ground_at_lambda0_kcal_mol": 2.299895438714884,
+     "ground_at_lambda1_kcal_mol": -2.8983723614364862,
+     "share_on_E3848_at_lambda0": 0.8291001331255403,
+     "share_on_E3848_at_lambda1": 0.9968239631890622,
+     "lambda_of_equal_sharing": null
+    },
+    "D": {
+     "ground_at_lambda0_kcal_mol": 1.7856659641256556,
+     "ground_at_lambda1_kcal_mol": -3.9961196273798123,
+     "share_on_E3848_at_lambda0": 0.9543699794793448,
+     "share_on_E3848_at_lambda1": 0.9997042996626291,
+     "lambda_of_equal_sharing": null
+    }
+   },
+   "across_the_path": {
+    "H": {
+     "path_overstates_barrier_kcal_mol": 0.04478927501339988,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.19428702770290496,
+     "net_change_of_top_above_ground_kcal_mol": 0.14949775268950508
+    },
+    "D": {
+     "path_overstates_barrier_kcal_mol": 0.04478927501339988,
+     "zero_point_across_top_minus_wells_kcal_mol": 0.13743486825379758,
+     "net_change_of_top_above_ground_kcal_mol": 0.0926455932403977
+    }
+   }
+  },
+  {
+   "R_A": 2.55,
+   "frames": {
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.7367735470941668,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.6259714163606986,
+       9.826494908775203,
+       14.638433862943202
+      ],
+      "share_on_E3848": 0.9907481615882174,
+      "splitting_cm1": 2168.664094089435,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.5758475748589262,
+       7.235756580485031,
+       11.106612926232629
+      ],
+      "share_on_E3848": 0.9985862482206551,
+      "splitting_cm1": 1629.8264742627582,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3922": {
+     "branch_kept": false,
+     "H_to_E3848_A": 1.0243321174805213,
+     "H_to_E3922_A": 1.5424196096544796
+    },
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0233399598325053,
+     "H_to_E3922_A": 1.54402809353512
+    }
+   },
+   "level_of_theory": "svp"
+  },
+  {
+   "R_A": 2.5,
+   "frames": {
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.6799599198396841,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.4408365240087733,
+       9.283407388953492,
+       14.229639071971178
+      ],
+      "share_on_E3848": 0.9762586354721934,
+      "splitting_cm1": 2043.46837286874,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.45209477446042,
+       6.834272545995191,
+       10.516447965754196
+      ],
+      "share_on_E3848": 0.9944213623034177,
+      "splitting_cm1": 1532.6885864831438,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0281772403720866,
+     "H_to_E3922_A": 1.4882477368533735
+    }
+   },
+   "level_of_theory": "svp"
+  },
+  {
+   "R_A": 2.45,
+   "frames": {
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.621743486973955,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.2696636572945863,
+       8.923871469683945,
+       14.234315048670396
+      ],
+      "share_on_E3848": 0.948779637261181,
+      "splitting_cm1": 1977.5874534222403,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.3313306028721854,
+       6.497555186157115,
+       10.19331384554971
+      ],
+      "share_on_E3848": 0.9825072087198726,
+      "splitting_cm1": 1457.1578791268205,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.034703846814097,
+     "H_to_E3922_A": 1.4309578437187702
+    }
+   },
+   "level_of_theory": "svp"
+  },
+  {
+   "R_A": 2.4,
+   "frames": {
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.5643286573146433,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.1384747370611876,
+       8.811346495058388,
+       14.629127194872126
+      ],
+      "share_on_E3848": 0.9054666588724205,
+      "splitting_cm1": 1984.1152617183106,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.2300815989729017,
+       6.294798384304158,
+       10.18226131319534
+      ],
+      "share_on_E3848": 0.9557528167971023,
+      "splitting_cm1": 1421.6550192535337,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0424756179788413,
+     "H_to_E3922_A": 1.372333028034808
+    }
+   },
+   "level_of_theory": "svp"
+  },
+  {
+   "R_A": 2.35,
+   "frames": {
+    "1.00": {
+     "wells": [
+      {
+       "s_A": 0.5065130260521048,
+       "E_kcal_mol": 0.0
+      }
+     ],
+     "double_well": false,
+     "barrier_top_kcal_mol": null,
+     "H": {
+      "levels_kcal_mol": [
+       3.0955991965020075,
+       9.019546448951587,
+       15.440939318621531
+      ],
+      "share_on_E3848": 0.8529323560157461,
+      "splitting_cm1": 2071.9301712805027,
+      "top_above_ground_kcal_mol": null
+     },
+     "D": {
+      "levels_kcal_mol": [
+       2.181695787818171,
+       6.3176666169893,
+       10.527436642558314
+      ],
+      "share_on_E3848": 0.913073224504347,
+      "splitting_cm1": 1446.576477356748,
+      "top_above_ground_kcal_mol": null
+     },
+     "level_of_theory": "svp"
+    }
+   },
+   "relaxed": {
+    "E3848": {
+     "branch_kept": true,
+     "H_to_E3848_A": 1.0488944651143195,
+     "H_to_E3922_A": 1.3159631964519323
+    }
+   },
+   "level_of_theory": "svp"
+  }
+ ]
+}

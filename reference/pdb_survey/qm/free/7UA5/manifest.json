@@ -1,0 +1,107 @@
+{
+ "structure": "7UA5",
+ "chain": "A",
+ "site_residues": [
+  3848,
+  3922,
+  4931
+ ],
+ "OO_A": 5.364275253936913,
+ "oxygen_pairs_A": {
+  "OE1-OE1": 6.002552623676031,
+  "OE1-OE2": 6.196668379056631,
+  "OE2-OE1": 5.5627665778818765,
+  "OE2-OE2": 5.364275253936913
+ },
+ "n_qm_atoms": 33,
+ "qm_charge": -1,
+ "multiplicity": 1,
+ "proton_local": 32,
+ "points": [
+  {
+   "label": "E3848_OE1_syn",
+   "residue": "E3848",
+   "oxygen": "OE1",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3848_OE1_syn.xyz",
+   "nearest_point_charge_A": 2.164992772577103,
+   "nearest_quantum_atom_A": 1.847907175403942
+  },
+  {
+   "label": "E3848_OE1_anti",
+   "residue": "E3848",
+   "oxygen": "OE1",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3848_OE1_anti.xyz",
+   "nearest_point_charge_A": 2.868258520745496,
+   "nearest_quantum_atom_A": 1.8479071754039418
+  },
+  {
+   "label": "E3848_OE2_syn",
+   "residue": "E3848",
+   "oxygen": "OE2",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3848_OE2_syn.xyz",
+   "nearest_point_charge_A": 1.3587173315035672,
+   "nearest_quantum_atom_A": 1.847683815715461
+  },
+  {
+   "label": "E3848_OE2_anti",
+   "residue": "E3848",
+   "oxygen": "OE2",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3848_OE2_anti.xyz",
+   "nearest_point_charge_A": 1.8500214044359304,
+   "nearest_quantum_atom_A": 1.847683815715465
+  },
+  {
+   "label": "E3922_OE1_syn",
+   "residue": "E3922",
+   "oxygen": "OE1",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3922_OE1_syn.xyz",
+   "nearest_point_charge_A": 2.843320915718184,
+   "nearest_quantum_atom_A": 1.8478403092511102
+  },
+  {
+   "label": "E3922_OE1_anti",
+   "residue": "E3922",
+   "oxygen": "OE1",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3922_OE1_anti.xyz",
+   "nearest_point_charge_A": 3.200317247370289,
+   "nearest_quantum_atom_A": 1.6454851198484404
+  },
+  {
+   "label": "E3922_OE2_syn",
+   "residue": "E3922",
+   "oxygen": "OE2",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3922_OE2_syn.xyz",
+   "nearest_point_charge_A": 3.7335456005257743,
+   "nearest_quantum_atom_A": 1.8477358673419546
+  },
+  {
+   "label": "E3922_OE2_anti",
+   "residue": "E3922",
+   "oxygen": "OE2",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA5\\inputs\\E3922_OE2_anti.xyz",
+   "nearest_point_charge_A": 3.1460199386766243,
+   "nearest_quantum_atom_A": 1.8477358673419815
+  }
+ ],
+ "embedding": "<results>\\pdb_survey\\qm\\free\\7UA5\\embedding.csv",
+ "n_embedding_charges": 707,
+ "embedding_net_charge_e": -0.999999999999994,
+ "skipped_unparameterized_residues": [],
+ "method": {
+  "xc": "pbe0",
+  "basis": "def2-tzvp",
+  "density_fit": true,
+  "grid_level": 3,
+  "conv_tol": 1e-08,
+  "max_cycle": 120,
+  "level_shift": 0.0
+ }
+}

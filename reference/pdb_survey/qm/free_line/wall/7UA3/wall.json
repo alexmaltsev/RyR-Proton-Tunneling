@@ -1,0 +1,36 @@
+{
+ "profile": "7UA3",
+ "scale": "relative (line_profile.json)",
+ "R_A": 4.806824939604109,
+ "last_position": {
+  "q_A": 3.006824939604109,
+  "energy_kcal_mol": 2.929677742591432,
+  "energy_Eh": -784.2053178416901
+ },
+ "rows": [
+  {
+   "from_E3922_O_A": 0.85,
+   "q_A": 3.1068249396041088,
+   "energy_Eh": -784.1931511046453,
+   "energy_on_profile_scale_kcal_mol": 10.564420506651837,
+   "aufbau_gap_Eh": 0.15159721645598784,
+   "elapsed_s": 105.17200000002049
+  },
+  {
+   "from_E3922_O_A": 0.8,
+   "q_A": 3.206824939604109,
+   "energy_Eh": -784.1708799479237,
+   "energy_on_profile_scale_kcal_mol": 24.53978234777378,
+   "aufbau_gap_Eh": 0.152137073920727,
+   "elapsed_s": 102.03100000001723
+  },
+  {
+   "from_E3922_O_A": 0.75,
+   "q_A": 3.306824939604109,
+   "energy_Eh": -784.1345204364017,
+   "energy_on_profile_scale_kcal_mol": 47.35572030016692,
+   "aufbau_gap_Eh": 0.15173357144109592,
+   "elapsed_s": 78.09400000001187
+  }
+ ]
+}

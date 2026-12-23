@@ -1,0 +1,53 @@
+[
+ {
+  "model": "7U9Z",
+  "kind": "human open",
+  "setting": "water",
+  "start": "E3922_OE2_anti",
+  "waters": 2,
+  "converged": true,
+  "relative": 0.0,
+  "proton_on": "E3922_OE2",
+  "OH": 0.9904898897297472,
+  "next_oxygen": "E3922_OE1",
+  "H_next": 3.0361367064489535,
+  "OO": 3.034134810036237,
+  "coordination": 5,
+  "Ca_T4931": 2.387938602659442,
+  "Ca_moved": 0.5849757853464024
+ },
+ {
+  "model": "7U9Z",
+  "kind": "human open",
+  "setting": "water",
+  "start": "pair_E3848",
+  "waters": 2,
+  "converged": true,
+  "relative": -8.349131781375036,
+  "proton_on": "E3848_OE2",
+  "OH": 1.0233399598395108,
+  "next_oxygen": "E3922_OE1",
+  "H_next": 1.544676875330709,
+  "OO": 2.5506516974620204,
+  "coordination": 6,
+  "Ca_T4931": 2.416760740813606,
+  "Ca_moved": 0.5326827184763553
+ },
+ {
+  "model": "7U9Z",
+  "kind": "human open",
+  "setting": "water",
+  "start": "pair_E3922",
+  "waters": 2,
+  "converged": true,
+  "relative": -8.510569747304544,
+  "proton_on": "E3848_OE2",
+  "OH": 1.0218330685893995,
+  "next_oxygen": "E3922_OE1",
+  "H_next": 1.5513002089684897,
+  "OO": 2.5540911977402496,
+  "coordination": 6,
+  "Ca_T4931": 2.401491816055564,
+  "Ca_moved": 0.5121410849438731
+ }
+]

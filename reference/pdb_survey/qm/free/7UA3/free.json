@@ -1,0 +1,108 @@
+{
+ "structure": "7UA3",
+ "OO_A": 4.806824939604109,
+ "definition": "dE = E(H on E3848) - E(H on E3922), lowest of the four positions on each residue",
+ "dE_kcal_mol": 35.67101774859475,
+ "best": {
+  "E3848": "E3848_OE1_anti",
+  "E3922": "E3922_OE2_syn"
+ },
+ "rows": [
+  {
+   "label": "E3848_OE1_syn",
+   "residue": "E3848",
+   "oxygen": "OE1",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3848_OE1_syn.xyz",
+   "nearest_point_charge_A": 2.816639846522262,
+   "nearest_quantum_atom_A": 1.8479261317001743,
+   "energy_kcal_mol": -492087.74833777756,
+   "aufbau_gap_Eh": 0.08377529986386918,
+   "relative_kcal_mol": 41.48719257803168
+  },
+  {
+   "label": "E3848_OE1_anti",
+   "residue": "E3848",
+   "oxygen": "OE1",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3848_OE1_anti.xyz",
+   "nearest_point_charge_A": 2.6594094550755907,
+   "nearest_quantum_atom_A": 1.7287605428832211,
+   "energy_kcal_mol": -492093.564512607,
+   "aufbau_gap_Eh": 0.10347209300814082,
+   "relative_kcal_mol": 35.67101774859475
+  },
+  {
+   "label": "E3848_OE2_syn",
+   "residue": "E3848",
+   "oxygen": "OE2",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3848_OE2_syn.xyz",
+   "nearest_point_charge_A": 1.7885690219558836,
+   "nearest_quantum_atom_A": 1.847635209403468,
+   "energy_kcal_mol": -492069.00785268075,
+   "aufbau_gap_Eh": 0.03790893235718257,
+   "relative_kcal_mol": 60.227677674847655
+  },
+  {
+   "label": "E3848_OE2_anti",
+   "residue": "E3848",
+   "oxygen": "OE2",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3848_OE2_anti.xyz",
+   "nearest_point_charge_A": 1.890882413474521,
+   "nearest_quantum_atom_A": 1.8476352094034565,
+   "energy_kcal_mol": -492073.34783583414,
+   "aufbau_gap_Eh": 0.07511933386741886,
+   "relative_kcal_mol": 55.88769452145789
+  },
+  {
+   "label": "E3922_OE1_syn",
+   "residue": "E3922",
+   "oxygen": "OE1",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3922_OE1_syn.xyz",
+   "nearest_point_charge_A": 3.1230339443814708,
+   "nearest_quantum_atom_A": 1.8479344034550682,
+   "energy_kcal_mol": -492122.05178663373,
+   "aufbau_gap_Eh": 0.17957606482786506,
+   "relative_kcal_mol": 7.183743721863721
+  },
+  {
+   "label": "E3922_OE1_anti",
+   "residue": "E3922",
+   "oxygen": "OE1",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3922_OE1_anti.xyz",
+   "nearest_point_charge_A": 2.160041639320584,
+   "nearest_quantum_atom_A": 1.753119561191244,
+   "energy_kcal_mol": -492105.9587229201,
+   "aufbau_gap_Eh": 0.1362655339061632,
+   "relative_kcal_mol": 23.276807435497176
+  },
+  {
+   "label": "E3922_OE2_syn",
+   "residue": "E3922",
+   "oxygen": "OE2",
+   "conformer": "syn",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3922_OE2_syn.xyz",
+   "nearest_point_charge_A": 2.623573318601561,
+   "nearest_quantum_atom_A": 1.8471762932923077,
+   "energy_kcal_mol": -492129.2355303556,
+   "aufbau_gap_Eh": 0.17618629439155298,
+   "relative_kcal_mol": 0.0
+  },
+  {
+   "label": "E3922_OE2_anti",
+   "residue": "E3922",
+   "oxygen": "OE2",
+   "conformer": "anti",
+   "xyz": "<results>\\pdb_survey\\qm\\free\\7UA3\\inputs\\E3922_OE2_anti.xyz",
+   "nearest_point_charge_A": 2.517584551995837,
+   "nearest_quantum_atom_A": 1.847176293292319,
+   "energy_kcal_mol": -492121.51744947507,
+   "aufbau_gap_Eh": 0.16695937749014467,
+   "relative_kcal_mol": 7.71808088052785
+  }
+ ]
+}

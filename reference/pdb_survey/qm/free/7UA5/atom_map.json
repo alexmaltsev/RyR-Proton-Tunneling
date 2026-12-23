@@ -1,0 +1,431 @@
+[
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "CB",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   182.238,
+   251.183,
+   230.028
+  ],
+  "source_id": "26424"
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HB2",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   182.38002890029946,
+   251.0604298832493,
+   231.1029538634173
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HB3",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   181.16515342980796,
+   251.23169559596153,
+   229.82790045175182
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "CG",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   182.891,
+   252.487,
+   229.62
+  ],
+  "source_id": "26425"
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HG2",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   183.97328919222699,
+   252.42105050045976,
+   229.74290898942775
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HG3",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   182.66320717921224,
+   252.6904283113202,
+   228.60567750615897
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "CD",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   182.355,
+   253.667,
+   230.4
+  ],
+  "source_id": "26426"
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "OE1",
+  "resname": "GLU",
+  "element": "O",
+  "xyz": [
+   181.414,
+   253.472,
+   231.198
+  ],
+  "source_id": "26427"
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "OE2",
+  "resname": "GLU",
+  "element": "O",
+  "xyz": [
+   182.872,
+   254.789,
+   230.217
+  ],
+  "source_id": "26428"
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HCAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   182.64735361000606,
+   250.30153473524825,
+   229.5344935572749
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "CB",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   187.178,
+   251.536,
+   226.751
+  ],
+  "source_id": "27031"
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "HB2",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   186.28057955591086,
+   250.92427916815996,
+   226.64873243658334
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "HB3",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   187.16867336216131,
+   252.23700410540886,
+   225.91451832145893
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "CG",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   187.111,
+   252.332,
+   228.04
+  ],
+  "source_id": "27032"
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "HG2",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   186.25074117595318,
+   252.9687270085768,
+   228.05053509622178
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "HG3",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   188.0119854753902,
+   252.93259848289395,
+   228.17797270171806
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "CD",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   186.838,
+   251.455,
+   229.245
+  ],
+  "source_id": "27033"
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "OE1",
+  "resname": "GLU",
+  "element": "O",
+  "xyz": [
+   186.14,
+   250.431,
+   229.089
+  ],
+  "source_id": "27034"
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "OE2",
+  "resname": "GLU",
+  "element": "O",
+  "xyz": [
+   187.317,
+   251.789,
+   230.349
+  ],
+  "source_id": "27035"
+ },
+ {
+  "chain": "A",
+  "resnum": 3922,
+  "name": "HCAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   188.06624537937688,
+   250.90959080876073,
+   226.6689532380495
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "CA",
+  "resname": "THR",
+  "element": "C",
+  "xyz": [
+   185.123,
+   251.204,
+   237.687
+  ],
+  "source_id": "33446"
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "HA",
+  "resname": "THR",
+  "element": "H",
+  "xyz": [
+   184.5965453329075,
+   250.4361616451293,
+   237.11912839254956
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "C",
+  "resname": "THR",
+  "element": "C",
+  "xyz": [
+   186.492,
+   251.386,
+   237.043
+  ],
+  "source_id": "33447"
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "O",
+  "resname": "THR",
+  "element": "O",
+  "xyz": [
+   186.631,
+   251.267,
+   235.82
+  ],
+  "source_id": "33448"
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "N",
+  "resname": "GLU",
+  "element": "N",
+  "xyz": [
+   187.513,
+   251.675,
+   237.846
+  ],
+  "source_id": "33452"
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "H",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   187.32777306081164,
+   251.77906150786475,
+   238.82901623665913
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "CA",
+  "resname": "GLU",
+  "element": "C",
+  "xyz": [
+   188.856,
+   251.931,
+   237.344
+  ],
+  "source_id": "33453"
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "HA",
+  "resname": "GLU",
+  "element": "H",
+  "xyz": [
+   188.78345334792192,
+   252.36772998268324,
+   236.34493662275872
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "HN_CAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   185.2118695276348,
+   250.88362161886275,
+   238.7250558269948
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4931,
+  "name": "HB_CAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   184.54921671955816,
+   252.12890439235397,
+   237.6284798146813
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "HC_CAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   189.4513321253182,
+   251.0236909436256,
+   237.24167729096092
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 4932,
+  "name": "HB_CAP",
+  "resname": "CAP",
+  "element": "H",
+  "xyz": [
+   189.3707524301762,
+   252.63655969336736,
+   237.9961621383698
+  ],
+  "source_id": null
+ },
+ {
+  "chain": "A",
+  "resnum": 3848,
+  "name": "HTRANS",
+  "resname": "GLH",
+  "element": "H",
+  "xyz": [
+   184.5965,
+   252.561,
+   229.8225
+  ],
+  "source_id": null
+ }
+]

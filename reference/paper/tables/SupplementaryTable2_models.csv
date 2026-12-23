@@ -1,0 +1,16 @@
+Model,Structure,Res. (Å),O···O (Å),"Ca2+–O, E3848 (Å)","Ca2+–O, E3922 (Å)",ΔE (kcal/mol),Barrier (kcal/mol),"ΔE, Ca2+ bound → removed (kcal/mol)"
+7UA4,"human RyR2-R2474S, PKA-phosphorylated, open, with calmodulin",2.93,2.99,3.12,2.38,−26.1,4.22,−26.1 → −7.7
+7U9Z,"human RyR2-R2474S, PKA-phosphorylated, open",3.29,3.58,3.40,2.39,−30.8,26.23,–
+26IW,"mouse, closed, Ca2+ bound (with Ryanozole; local refinement)",3.02,2.66,3.01,2.29,−25.0,none (single well),−25.0 → +2.0
+26IT,"mouse, open, Ca2+ bound (local refinement)",2.46,2.75,2.90,2.34,−18.1,0.14,−18.1 → −2.0
+8UXI,"human RyR2-R420W, PKA-phosphorylated, open",3.29,3.51,2.54,2.46,−0.4,–,–
+8RRS,"mouse, open, with caffeine and a nanobody",3.40,2.99,2.77,2.22,−21.0,–,–
+7VMO,"mouse, open (class 1 of a Ca2+ data set)",3.50,3.22,2.86,2.59,−24.0,–,–
+7VMP,"mouse, open (class 2 of the 7VMO data set)",3.50,3.22,3.07,2.88,−23.4,–,–
+26IV,"mouse, open, Ca2+ bound (with Ryanozole; local refinement)",2.64,2.68,2.66,2.51,−8.3,–,–
+7U9X,"human RyR2-R2474S, PKA-phosphorylated, closed, no Ca2+",2.58,4.23,–,–,+37.1,–,–
+7U9T,"human, PKA-phosphorylated, closed, with calmodulin, no Ca2+",2.68,6.09,–,–,+9.8,–,–
+7UA5,"human, dephosphorylated, closed, no Ca2+",2.83,5.36,–,–,+48.2,–,–
+7UA3,"human RyR2-R2474S, PKA-phosphorylated, closed, with calmodulin, no Ca2+",2.97,4.81,–,–,+35.7,–,–
+7U9Q,"human, PKA-phosphorylated, closed, no Ca2+",3.11,6.02,–,–,+12.8,–,–
+26IU,"mouse, closed, no Ca2+ (local refinement)",2.58,4.57,–,–,+32.4,–,–

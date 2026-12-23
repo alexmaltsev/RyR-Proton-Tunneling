@@ -1,0 +1,25 @@
+section,printed,digits,kind,cited,quantity,percent
+Additional calculations,4.1,1,computed,,relaxed.2.7.HD;relaxed_summary.HD.min,0
+Additional calculations,8.8,1,computed,,relaxed.2.8.HD;relaxed_summary.HD.max,0
+Additional calculations,3.0,1,computed,,relaxed.2.7.top_D;relaxed_levels.2.7.top_D,0
+Additional calculations,6.6,1,computed,,relaxed.2.8.top_D;relaxed_levels.2.8.top_D,0
+Additional calculations,5.7,1,computed,,relaxed_wb97x.2.7.HD,0
+Additional calculations,15.0,1,computed,,relaxed_wb97x.2.8.HD,0
+Additional calculations,3.78,2,computed,,ua4.at_280.HD,0
+Additional calculations,3.14,2,computed,,ua4.HD,0
+Additional calculations,2.68,2,computed,,ua4.at_340.HD,0
+Additional calculations,5.92,2,computed,,scan_7UA4[0].HD;scan_7UA4_summary.HD.max,0
+Additional calculations,3.32,2,computed,,scan_7UA4[1].HD,0
+Additional calculations,1.81,2,computed,,scan_7UA4[2].HD;scan_7UA4_summary.HD.min,0
+Additional calculations,1.08,2,computed,,scan_7UA4[3].HD,0
+Additional calculations,49.45,2,computed,,relaxed.3.0.HD,0
+Additional calculations,18.83,2,computed,,relaxed.2.9.HD,0
+Additional calculations,8.84,2,computed,,relaxed.2.8.HD,0
+Additional calculations,5.25,2,computed,,relaxed.2.75.HD,0
+Additional calculations,4.09,2,computed,,relaxed.2.7.HD,0
+Additional calculations,2.56,2,computed,,relaxed.2.65.HD,0
+Additional calculations,1.53,2,computed,,relaxed.2.6.HD,0
+Additional calculations,38.78,2,computed,,relaxed_wb97x.2.9.HD,0
+Additional calculations,15.02,2,computed,,relaxed_wb97x.2.8.HD,0
+Additional calculations,5.72,2,computed,,relaxed_wb97x.2.7.HD,0
+Additional calculations,2.00,2,computed,,relaxed_wb97x.2.6.HD,0

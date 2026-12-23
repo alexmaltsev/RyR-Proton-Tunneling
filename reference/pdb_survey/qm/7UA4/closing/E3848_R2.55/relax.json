@@ -1,0 +1,46 @@
+{
+ "structure": "7UA4",
+ "branch": "E3848",
+ "R_A": 2.55,
+ "bridging_oxygens": [
+  "E3848_OE1",
+  "E3922_OE1"
+ ],
+ "waters": 2,
+ "finished": true,
+ "converged": true,
+ "steps": 10,
+ "branch_kept": true,
+ "E_svp_kcal_mol": -1012489.0565030442,
+ "E_tzvp_kcal_mol": -1013199.856917741,
+ "E_lj_kcal_mol": -13.864914790421702,
+ "dE_dR_svp_kcal_mol_A": 3.7921697713709155,
+ "bridge": {
+  "OO_A": 2.550000000000146,
+  "H_to_E3848_A": 1.0353498203448863,
+  "H_to_E3922_A": 1.5439028109974873,
+  "q_A": -0.508552990652601,
+  "O_H_O_angle_deg": 162.3765068257195
+ },
+ "geometry": {
+  "proton_on": "E3848_OE1",
+  "OH_A": 1.0353498203448863,
+  "proton_next_oxygen": "E3922_OE1",
+  "H_to_next_oxygen_A": 1.5439028109974873,
+  "H_to_nearest_water_O_A": 4.043697888209005,
+  "OO_pair_A": 2.550000000000146,
+  "Ca_ligand_A": {
+   "E3848_OE1": 4.005460323133961,
+   "E3848_OE2": 2.3237415371229155,
+   "E3922_OE1": 3.605072516818065,
+   "E3922_OE2": 2.3670927455874877,
+   "T4931_O": 2.238122510954703,
+   "water1": 2.349581171125863,
+   "water2": 2.344258965732697
+  },
+  "coordination_number": 5,
+  "Ca_moved_A": 0.00959166026533036,
+  "heavy_rms_moved_A": 0.017218277737026742,
+  "heavy_max_moved_A": 0.029177909069292414
+ }
+}

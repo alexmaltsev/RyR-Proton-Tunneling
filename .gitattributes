@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+reference/** -text -whitespace
+*.gz -text
+*.npz -text
+*.pdf -text
+*.png -text
+*.mp4 -text
+*.webp -text

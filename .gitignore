@@ -1,0 +1,8 @@
+.venv-*/
+.bootstrap/
+results/
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+*.egg-info/

@@ -1,0 +1,389 @@
+{
+  "structure": "26IW",
+  "chain": "A",
+  "site_residues": [
+    3847,
+    3921,
+    4930
+  ],
+  "grip": {
+    "Ca_A_OE1_A": 3.0084913162580293,
+    "Ca_A_OE2_A": 3.384686691556547,
+    "Ca_B_OE1_A": 2.3661390491684973,
+    "Ca_B_OE2_A": 2.2881584298295468,
+    "Ca_T_O_A": 3.1839762876001307
+  },
+  "skipped_unparameterized_residues": [],
+  "raw_mmcif": "<results>\\pdb_survey\\files\\26IW\\26IW.cif.gz",
+  "R_A": 2.6615117884390265,
+  "donor": {
+    "source_id": "3822",
+    "chain": "A",
+    "resnum": 3847,
+    "resname": "GLU",
+    "name": "OE1",
+    "element": "O",
+    "xyz": [
+      224.508,
+      190.116,
+      222.058
+    ],
+    "occupancy": 1.0,
+    "bfactor": 125.2,
+    "local_index": 7
+  },
+  "acceptor": {
+    "source_id": "5010",
+    "chain": "A",
+    "resnum": 3921,
+    "resname": "GLU",
+    "name": "OE2",
+    "element": "O",
+    "xyz": [
+      226.447,
+      191.426,
+      223.326
+    ],
+    "occupancy": 1.0,
+    "bfactor": 118.85,
+    "local_index": 18
+  },
+  "proton_local": 33,
+  "calcium": {
+    "source_id": "67298",
+    "chain": "A",
+    "resnum": 5002,
+    "resname": "CA",
+    "name": "CA",
+    "element": "Ca",
+    "xyz": [
+      227.43,
+      190.522,
+      221.468
+    ],
+    "occupancy": 1.0,
+    "bfactor": 132.12
+  },
+  "oxygen_pairs": [
+    {
+      "donor": "OE1",
+      "acceptor": "OE1",
+      "R_A": 3.464511798219186
+    },
+    {
+      "donor": "OE1",
+      "acceptor": "OE2",
+      "R_A": 2.6615117884390265
+    },
+    {
+      "donor": "OE2",
+      "acceptor": "OE1",
+      "R_A": 3.2879552916668335
+    },
+    {
+      "donor": "OE2",
+      "acceptor": "OE2",
+      "R_A": 3.8861195298137505
+    }
+  ],
+  "ca_donor_A": 3.0084913162580293,
+  "ca_acceptor_A": 2.2881584298295468,
+  "ca_thr_carbonyl_A": 3.1839762876001307,
+  "n_qm_atoms": 34,
+  "qm_charge": 1,
+  "multiplicity": 1,
+  "points": [
+    {
+      "point_id": "q00",
+      "q_A": -0.86151179,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q00.xyz",
+      "xyz_sha256": "64ce99a82f6ead6bd963227fb9048e967b6c75e18931445f3955465488ca51d6"
+    },
+    {
+      "point_id": "q01",
+      "q_A": -0.80407767,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q01.xyz",
+      "xyz_sha256": "cd62fe81544d9df6b5e481429a9754586dfe9aa4c27511a7917428c030b5b788"
+    },
+    {
+      "point_id": "q02",
+      "q_A": -0.74664355,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q02.xyz",
+      "xyz_sha256": "861de8eb940a900a9aa6045e5486278b55f5ab5231235ccc64d78309a63bd4d4"
+    },
+    {
+      "point_id": "q03",
+      "q_A": -0.68920943,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q03.xyz",
+      "xyz_sha256": "ee8a29e82ad8748f3f76cef7bfbff1b747c236eac485142df7f9ac7f86100310"
+    },
+    {
+      "point_id": "q04",
+      "q_A": -0.66151179,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q04.xyz",
+      "xyz_sha256": "5aadb23018ecc89832c134d161bb71531f27b726f33ec10635914ef6c7d68775"
+    },
+    {
+      "point_id": "q05",
+      "q_A": -0.63177531,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q05.xyz",
+      "xyz_sha256": "c5dc8f978ee2c43b302f4a8ec71276db12fd3004fa2c7dc0b75339c132716480"
+    },
+    {
+      "point_id": "q06",
+      "q_A": -0.57434119,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q06.xyz",
+      "xyz_sha256": "7f8f6566fc99ba53f9f0fe9710ac296d7159b578e6446b31a24a9a9b970026e9"
+    },
+    {
+      "point_id": "q07",
+      "q_A": -0.51690707,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q07.xyz",
+      "xyz_sha256": "df14376f5b65fd980c263db6503f98bffd9bc1ed6a80a2f86953ef5a7b675e8c"
+    },
+    {
+      "point_id": "q08",
+      "q_A": -0.45947295,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q08.xyz",
+      "xyz_sha256": "a9c9d26404a0486f55bce37daa5d59a1dd96c2eeebe862962b96ba0957dac72a"
+    },
+    {
+      "point_id": "q09",
+      "q_A": -0.40203883,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q09.xyz",
+      "xyz_sha256": "6a6d1033639280936198a89a2f36a1d8d2981fae804d67ce042384bf47689c26"
+    },
+    {
+      "point_id": "q10",
+      "q_A": -0.34460472,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q10.xyz",
+      "xyz_sha256": "1f78453c809e0d58a34f4b938746210d07954efd9fa27b95ffb688efc39338eb"
+    },
+    {
+      "point_id": "q11",
+      "q_A": -0.2871706,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q11.xyz",
+      "xyz_sha256": "72b371aeafd5c3ef9b1d41bbfc06adc6ea05bb025b3b6b4d8f311381d27e1dcb"
+    },
+    {
+      "point_id": "q12",
+      "q_A": -0.22973648,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q12.xyz",
+      "xyz_sha256": "4ab84cfc2bd99eab8163d3e0e93a804d5d3c382699a4d326fdc883ce8b820fe2"
+    },
+    {
+      "point_id": "q13",
+      "q_A": -0.17230236,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q13.xyz",
+      "xyz_sha256": "f75b9ab6da9b928ed954cc326c83924c14153eeac03363e1a7489804a2d6c33f"
+    },
+    {
+      "point_id": "q14",
+      "q_A": -0.11486824,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q14.xyz",
+      "xyz_sha256": "d3228045758142384890e601de643586b05e51c92099d691ce3ed89161dc1328"
+    },
+    {
+      "point_id": "q15",
+      "q_A": -0.05743412,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q15.xyz",
+      "xyz_sha256": "b96514a76694b64d816553c0f3f0d0a95dcf71effb9e80d69ede2e047c33cc63"
+    },
+    {
+      "point_id": "q16",
+      "q_A": 0.0,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q16.xyz",
+      "xyz_sha256": "b0879d4e673f5ebff8eafb329ae7d353563393ff57819d986004c8441e0b60db"
+    },
+    {
+      "point_id": "q17",
+      "q_A": 0.05743412,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q17.xyz",
+      "xyz_sha256": "0c2f59eb308e64b5656781f69d10382429fb25dc261d7dbdc5046eb2bdf6f87c"
+    },
+    {
+      "point_id": "q18",
+      "q_A": 0.11486824,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q18.xyz",
+      "xyz_sha256": "0f14bb4288dea6930153c6ba2e73b63126f2b4b0754575aabb417430dfb92764"
+    },
+    {
+      "point_id": "q19",
+      "q_A": 0.17230236,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q19.xyz",
+      "xyz_sha256": "5fcb8ff0b6608910e60773dd46d5ab7597b7c9b86c1df76655627fa502fd91d3"
+    },
+    {
+      "point_id": "q20",
+      "q_A": 0.22973648,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q20.xyz",
+      "xyz_sha256": "792c75170f365930b03db7323017b42f436ba744614ab2252e4d105370d96baf"
+    },
+    {
+      "point_id": "q21",
+      "q_A": 0.2871706,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q21.xyz",
+      "xyz_sha256": "4ff44b5549268e7270b42285e3b8fb588abc4c4a57cef58b3450f07886fb62ab"
+    },
+    {
+      "point_id": "q22",
+      "q_A": 0.34460472,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q22.xyz",
+      "xyz_sha256": "86869da5c8e9432f74f5b05e281c6eee0b2e895919f760863c2f26d77afb6b8e"
+    },
+    {
+      "point_id": "q23",
+      "q_A": 0.40203883,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q23.xyz",
+      "xyz_sha256": "dddf95cdf969e88d01cc0f55ba2bfb0d31dc5aa4f2e90cbbaa9196edebf1b78b"
+    },
+    {
+      "point_id": "q24",
+      "q_A": 0.45947295,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q24.xyz",
+      "xyz_sha256": "dc7d4b3548b02da120395f511ee9b1a2e72fafc327572e028a71aa8725e581c5"
+    },
+    {
+      "point_id": "q25",
+      "q_A": 0.51690707,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q25.xyz",
+      "xyz_sha256": "92e9d54b88151a8fa823ce710fae497f2564cb0e2c7f8a7a02515dc14b6f3e22"
+    },
+    {
+      "point_id": "q26",
+      "q_A": 0.57434119,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q26.xyz",
+      "xyz_sha256": "d0302722e2abeb342e74ba6a8ea7a9de4ea27042a076b686807aeef9dae1a55d"
+    },
+    {
+      "point_id": "q27",
+      "q_A": 0.63177531,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q27.xyz",
+      "xyz_sha256": "2c13e52e635dc18ae3403579de2c28844239854cec82d933225c6b31d8669a44"
+    },
+    {
+      "point_id": "q28",
+      "q_A": 0.66151179,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q28.xyz",
+      "xyz_sha256": "0381b00ef9ff524634a929fc099ce58b3699b2af629416893f2808c665c56cb9"
+    },
+    {
+      "point_id": "q29",
+      "q_A": 0.68920943,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q29.xyz",
+      "xyz_sha256": "377205f9c649770cde97d785aa61e8ec94694a3ca5c572c812674b0235e2fc00"
+    },
+    {
+      "point_id": "q30",
+      "q_A": 0.74664355,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q30.xyz",
+      "xyz_sha256": "d09469cb706638642be14927c3ebe06da333b6e368b17a26da48fae24d3815bc"
+    },
+    {
+      "point_id": "q31",
+      "q_A": 0.80407767,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q31.xyz",
+      "xyz_sha256": "768d89e1105f34b892bfeb9306e291c785e7c4fd05628371da7f9365509c1417"
+    },
+    {
+      "point_id": "q32",
+      "q_A": 0.86151179,
+      "R_A": 2.6615117884390265,
+      "xyz": "<results>\\pdb_survey\\qm\\26IW\\inputs\\q32.xyz",
+      "xyz_sha256": "0be1070b04a3178621f5bbed13280be6d0b512bb5b15353c04109fadd1e12ab2"
+    }
+  ],
+  "method": {
+    "xc": "pbe0",
+    "basis": "def2-tzvp",
+    "density_fit": true,
+    "grid_level": 3,
+    "conv_tol": 1e-08,
+    "max_cycle": 120,
+    "level_shift": 0.0
+  },
+  "n_embedding_charges": 772,
+  "embedding_net_charge_e": -0.9999999999999929,
+  "embedding": "<results>\\pdb_survey\\qm\\26IW\\embedding.csv",
+  "embedding_residue_selection_radius_A": 12.0,
+  "excluded_embedding_parent_residues": [
+    [
+      "A",
+      3847
+    ],
+    [
+      "A",
+      3921
+    ],
+    [
+      "A",
+      4930
+    ],
+    [
+      "A",
+      4931
+    ]
+  ],
+  "minimum_qm_embedding_separation_A": 1.5536747389510366,
+  "max_native_heavy_coordinate_error_A": 4.9227844771419234e-14,
+  "hydrogen_preparation": {
+    "seed": 20260919,
+    "platform": "CPU",
+    "forcefield": "amber14-all.xml + amber14/tip3p.xml ions",
+    "max_iterations": 1000,
+    "initial_energy_kJ_mol": 16060.283092705653,
+    "final_energy_kJ_mol": -4538.724916270285,
+    "maximum_H_force_kJ_mol_nm": 8.345631593410248,
+    "histidine_variant": "HIE",
+    "active_glutamates_before_transfer_H": "GLU",
+    "peptide_fragment_termini": "internal AMBER templates; external bonds ignored"
+  },
+  "temperatures_K": [
+    280.0,
+    310.0,
+    340.0
+  ],
+  "q_mass_factor": 0.25,
+  "cpu_threads": 16,
+  "max_memory_MB": 90000,
+  "gpu_pool_bytes": 6442450944,
+  "source_hashes": {
+    "<results>\\pdb_survey\\files\\26IW\\26IW.cif.gz": "6cdd57476a9a1628a87095e83baa07593b43ada78c8dc272ada63f3789230c67",
+    "<results>\\pdb_survey\\qm\\26IW\\embedding.csv": "9c40301ab20e30644496299c4dae010bcb1d26814910a27575136a8bddb67515",
+    "<results>\\pdb_survey\\qm\\26IW\\atom_map.json": "0b46de6b827be5bbea539caf6831cdcb00de1ef0a83d6986c6b2d818d1f85996",
+    "<results>\\pdb_survey\\qm\\26IW\\native_cluster.xyz": "94c4c69562bcb0c079a937b3a9284e4b7bab8740bae852cfadb7acacabe8d094"
+  },
+  "claim_scope": "Fixed-heavy-atom proton-transfer profile at the deposited geometry of this entry."
+}

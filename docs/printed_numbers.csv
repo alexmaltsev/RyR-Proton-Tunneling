@@ -1,0 +1,597 @@
+section,printed,digits,kind,cited,quantity,percent
+Abstract,93.7,1,computed,,ua4.below,1
+Results,2.97,2,computed,,survey.rows.7UA3.resolution;series.7UA3.resolution,0
+Results,4.81,2,computed,,rendered.7UA3.pair,0
+Results,2.93,2,computed,,survey.rows.7UA4.resolution;series.7UA4.resolution;models.7UA4.resolution,0
+Results,2.38,2,computed,,rendered.7UA4.B_OE1,0
+Results,2.52,2,computed,,rendered.7UA4.A_OE2,0
+Results,2.99,2,computed,,rendered.7UA4.pair,0
+Results,3.5,1,setting,,,0
+Results,5.1,1,computed,,survey.OO_closed_free[0],0
+Results,0.6,1,computed,,survey.OO_closed_free[1],0
+Results,3.1,1,computed,,survey.OO_ion[0],0
+Results,0.3,1,computed,,survey.OO_ion[1],0
+Results,3.0,1,setting,,,0
+Results,2.4,1,computed,,survey.grip_E3922[0],0
+Results,0.1,1,computed,,survey.grip_E3922[1],0
+Results,2.7,1,computed,,survey.grip_E3848[0],0
+Results,0.2,1,computed,,survey.grip_E3848[1],0
+Results,3.1,1,computed,,survey.OO_both[0],0
+Results,0.4,1,computed,,survey.OO_both[1],0
+Legend Figure 1,2.75,2,setting,,,0
+Legend Figure 1,3.5,1,setting,,,0
+Legend Figure 1,5.1,1,computed,,survey.OO_closed_free[0],0
+Legend Figure 1,0.6,1,computed,,survey.OO_closed_free[1],0
+Legend Figure 1,3.1,1,computed,,survey.OO_ion[0],0
+Legend Figure 1,0.3,1,computed,,survey.OO_ion[1],0
+Legend Figure 1,3.2,1,setting,,,0
+Legend Figure 1,3.0,1,setting,,,0
+Results,5.2,1,literature,40,,0
+Results,9.4,1,literature,40,,0
+Results,7.2,1,setting,,,0
+Results,2.58,2,computed,,survey.rows.7U9X.resolution;closed_free_resolution.min,0
+Results,3.11,2,computed,,survey.rows.7U9Q.resolution;closed_free_resolution.max,0
+Results,28.7,1,computed,,free.stats.mean,0
+Results,16.7,1,computed,,free.stats.sd,0
+Results,1.0,1,setting,,,0
+Results,-26.1,1,computed,,two_state.7UA4.dE_fixed;ca_removal.7UA4.with;forces.7UA4.dE;point_charges.rows.7UA4.paper,0
+Results,-30.8,1,computed,,preference.7U9Z.dE;rule_sets.strong[6].dE;models.7U9Z.dE;two_state.7U9Z.dE_fixed;two_state.7U9Z.dE;forces.7U9Z.dE;point_charges.rows.7U9Z.paper,0
+Results,-25.0,1,computed,,preference.26IW.dE;rule_sets.strong[3].dE;models.26IW.dE;two_state.26IW.dE_fixed;two_state.26IW.dE;ca_removal.26IW.with;forces.26IW.dE;point_charges.rows.26IW.paper,0
+Results,-18.1,1,computed,,models.26IT.dE,0
+Results,-26.1,1,computed,,ca_removal.7UA4.with,0
+Results,-7.7,1,computed,,ca_removal.7UA4.without,0
+Results,-25.0,1,computed,,ca_removal.26IW.with,0
+Results,2.0,1,computed,,ca_removal.26IW.without,0
+Results,-18.1,1,computed,,ca_removal.26IT.with,0
+Results,-2.0,1,computed,,ca_removal.26IT.without,0
+Legend Figure 2,1.0,1,setting,,,0
+Results,8.3,1,computed,,preference.26IV.dE,0
+Results,2.54,2,computed,,preference.8UXI.pair_E3848;rule_sets.none[0].pair_E3848;rule_sets.none_pair.min;rule_sets.none_pair.max;forces.8UXI.grip.E3848 O;point_charges.rows.8UXI.facing;point_charges.below,0
+Results,2.46,2,computed,,preference.8UXI.pair_E3922,0
+Results,8.5,1,computed,,relaxed_models.7U9Z.below[0],0
+Results,4.81,2,computed,,closed_7UA3.R;rendered.7UA3.pair,0
+Results,2.99,2,computed,,preference.7UA4.R;models.7UA4.R;two_state.7UA4.R;ua4.R;forces.7UA4.R,0
+Results,4.2,1,computed,,models.7UA4.barrier;ua4.barrier;ua4.at_280.barrier;ua4.at_340.barrier,0
+Legend Figure 3,4.81,2,computed,,closed_7UA3.R;rendered.7UA3.pair,0
+Legend Figure 3,2.99,2,computed,,preference.7UA4.R;models.7UA4.R;two_state.7UA4.R;ua4.R;forces.7UA4.R,0
+Legend Figure 3,4.2,1,computed,,models.7UA4.barrier;ua4.barrier;ua4.at_280.barrier;ua4.at_340.barrier,0
+Legend Figure 3,0.11,2,computed,,crossing.7UA4.H.time_ps,0
+Legend Figure 3,93.7,1,computed,,models.7UA4.below;ua4.below,1
+Results,0.11,2,computed,,crossing.7UA4.H.time_ps,0
+Results,93.7,1,computed,,models.7UA4.below;ua4.below,1
+Results,10.8,1,computed,,models.7UA4.enhancement;ua4.enhancement,0
+Results,1.3,1,computed,,crossing.7UA4.H.top_above_lowest_level,0
+Results,1.5,1,computed,,ua4.thermal_ratio_280_340,0
+Results,3.8,1,computed,,ua4.classical_ratio_280_340,0
+Results,43.5,1,computed,,forces_7UA4.Ca_toward_E3922,0
+Results,83.1,1,computed,,forces_7UA4.E3922,0
+Results,39.4,1,computed,,forces_7UA4.E3848,0
+Results,2.54,2,computed,,relaxed_sites.7UA4.before.E3922,0
+Results,2.51,2,computed,,relaxed_sites.7U9Z.before.E3922,0
+Results,2.35,2,computed,,relaxed_sites.7UA4.after.E3922,0
+Results,2.34,2,computed,,relaxed_sites.7U9Z.after.E3922,0
+Results,2.25,2,computed,,relaxed_sites.7UA4.before.E3848,0
+Results,2.24,2,computed,,relaxed_sites.7U9Z.before.E3848,0
+Results,2.34,2,computed,,relaxed_sites.7UA4.after.E3848,0
+Results,2.39,2,computed,,relaxed_sites.7U9Z.after.E3848,0
+Results,0.2,1,computed,,open_spread.range.min,0
+Results,0.7,1,computed,,open_spread.range.max,0
+Results,2.33,2,literature,87,,0
+Results,0.07,2,literature,87,,0
+Results,0.2,1,computed,,relaxed_sites_E3922_above_reference_mean.7UA4;relaxed_sites_E3922_above_reference_mean.7U9Z,0
+Legend Figure 4,43.5,1,computed,,forces_7UA4.Ca_toward_E3922,0
+Legend Figure 4,83.1,1,computed,,forces_7UA4.E3922,0
+Legend Figure 4,39.4,1,computed,,forces_7UA4.E3848,0
+Legend Figure 4,3.4,1,computed,,forces_7UA4.T4931,0
+Legend Figure 4,2.50,2,setting,,,0
+Legend Figure 4,3.00,2,setting,,,0
+Legend Figure 4,2.60,2,setting,,,0
+Legend Figure 4,3.00,2,setting,,,0
+Legend Figure 4,2.33,2,literature,87,,0
+Legend Figure 4,0.07,2,literature,87,,0
+Legend Figure 4,2.36,2,literature,87,,0
+Legend Figure 4,0.10,2,literature,87,,0
+Legend Figure 4,2.54,2,computed,,relaxed_sites.7UA4.before.E3922,0
+Legend Figure 4,2.51,2,computed,,relaxed_sites.7U9Z.before.E3922,0
+Legend Figure 4,2.35,2,computed,,relaxed_sites.7UA4.after.E3922,0
+Legend Figure 4,2.34,2,computed,,relaxed_sites.7U9Z.after.E3922,0
+Legend Figure 4,2.25,2,computed,,relaxed_sites.7UA4.before.E3848,0
+Legend Figure 4,2.24,2,computed,,relaxed_sites.7U9Z.before.E3848,0
+Legend Figure 4,2.34,2,computed,,relaxed_sites.7UA4.after.E3848,0
+Legend Figure 4,2.39,2,computed,,relaxed_sites.7U9Z.after.E3848,0
+Legend Figure 4,0.03,2,computed,,relaxed_sites.7UA4.change.T4931,0
+Legend Figure 4,0.09,2,computed,,relaxed_sites.7U9Z.change.T4931,0
+Video 1,93.7,1,computed,,ua4.below,1
+Discussion,7.3,1,literature,56,,0
+Discussion,6.5,1,literature,56,,0
+Discussion,1.9,1,literature,56,,0
+Discussion,1.01,2,literature,61,,0
+Discussion,1.2,1,literature,63,,0
+Discussion,9.4,1,literature,63,,0
+Discussion,0.1,1,setting,,,0
+Methods,3.5,1,setting,,,0
+Methods,0.25,2,computed,,paired_refinements.local_better_by[0];paired_refinements.local_better_by[1];paired_refinements.local_better_by[2],0
+Methods,0.33,2,computed,,paired_refinements.local_better_by[4],0
+Methods,0.20,2,computed,,combined_classes.combined_better_by[0],0
+Methods,3.0,1,setting,,,0
+Methods,3.2,1,setting,,,0
+Methods,2.14,2,setting,,,0
+Methods,1.0,1,setting,,,0
+Methods,1.0,1,setting,,,0
+Methods,2.35,2,setting,,,0
+Methods,3.00,2,setting,,,0
+Methods,1.0,1,setting,,,0
+Methods,1.0,1,setting,,,0
+Methods,2.33,2,literature,87,,0
+Methods,0.07,2,literature,87,,0
+Methods,2.36,2,literature,87,,0
+Methods,0.10,2,literature,87,,0
+Methods,2.50,2,setting,,,0
+Methods,3.00,2,setting,,,0
+Methods,2.60,2,setting,,,0
+Methods,3.00,2,setting,,,0
+Supplementary Methods,3.5,1,setting,,,0
+Supplementary Methods,0.25,2,computed,,paired_refinements.local_better_by[0];paired_refinements.local_better_by[1];paired_refinements.local_better_by[2],0
+Supplementary Methods,0.33,2,computed,,paired_refinements.local_better_by[4],0
+Supplementary Methods,0.20,2,computed,,combined_classes.combined_better_by[0],0
+Supplementary Methods,3.0,1,setting,,,0
+Supplementary Methods,8.5,1,setting,,,0
+Supplementary Methods,2.14,2,setting,,,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,4.23,2,computed,,free.rows[0].OO;free.all[0].OO,0
+Supplementary Methods,6.09,2,computed,,free.rows[1].OO;free.all[1].OO,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,0.9,1,setting,,,0
+Supplementary Methods,0.9,1,setting,,,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,0.85,2,setting,,,0
+Supplementary Methods,0.80,2,setting,,,0
+Supplementary Methods,0.75,2,setting,,,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,0.10,2,setting,,,0
+Supplementary Methods,0.05,2,setting,,,0
+Supplementary Methods,2.40,2,setting,,,0
+Supplementary Methods,0.06,2,setting,,,0
+Supplementary Methods,2.35,2,setting,,,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,2.55,2,computed,,relaxed.2.55.OO;relaxed_wb97x.2.55.OO;relaxed_svp.2.55.OO;relaxed_summary.absent_from,0
+Supplementary Methods,2.40,2,setting,,,0
+Supplementary Methods,2.50,2,setting,,,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,0.075,3,setting,,,0
+Supplementary Methods,0.80,2,setting,,,0
+Supplementary Methods,0.80,2,setting,,,0
+Supplementary Methods,2.60,2,setting,,,0
+Supplementary Methods,2.70,2,setting,,,0
+Supplementary Methods,2.80,2,setting,,,0
+Supplementary Methods,0.9,1,computed,,relaxed.2.7.frame0.uphill,0
+Supplementary Methods,6.8,1,computed,,relaxed.3.0.frame0.uphill;relaxed_wb97x.3.0.frame0.uphill;relaxed_svp.3.0.frame0.uphill,0
+Supplementary Methods,2.70,2,setting,,,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,0.04,2,computed,,relaxed.2.7.lam,0
+Supplementary Methods,0.17,2,computed,,relaxed.3.0.lam,0
+Supplementary Methods,0.4,1,computed,,relaxed.3.0.reach;relaxed_wb97x.3.0.reach;relaxed_svp.3.0.reach,0
+Supplementary Methods,2.65,2,setting,,,0
+Supplementary Methods,2.60,2,setting,,,0
+Supplementary Methods,17.8,1,computed,,relaxed.3.0.barrier;relaxed_wb97x.3.0.barrier;relaxed_svp.3.0.barrier,0
+Supplementary Methods,13.0,1,computed,,relaxed.2.9.barrier;relaxed_svp.2.9.barrier,0
+Supplementary Methods,9.1,1,computed,,relaxed.2.8.barrier,0
+Supplementary Methods,6.6,1,computed,,relaxed.2.75.barrier;relaxed_wb97x.2.75.barrier;relaxed_svp.2.75.barrier,0
+Supplementary Methods,5.2,1,computed,,relaxed.2.7.barrier,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,2.90,2,setting,,,0
+Supplementary Methods,2.80,2,setting,,,0
+Supplementary Methods,2.75,2,setting,,,0
+Supplementary Methods,2.70,2,setting,,,0
+Supplementary Methods,3.0,1,computed,,relaxed.2.65.barrier;relaxed.2.65.frame0.barrier;relaxed_wb97x.2.65.barrier;relaxed_wb97x.2.65.frame0.barrier;relaxed_svp.2.65.barrier;relaxed_svp.2.65.frame0.barrier,0
+Supplementary Methods,1.4,1,computed,,relaxed.2.6.barrier;relaxed.2.6.frame0.barrier,0
+Supplementary Methods,2.65,2,setting,,,0
+Supplementary Methods,2.60,2,setting,,,0
+Supplementary Methods,2.55,2,computed,,relaxed.2.55.OO;relaxed_wb97x.2.55.OO;relaxed_svp.2.55.OO;relaxed_summary.absent_from,0
+Supplementary Methods,9.8,1,computed,,relaxed.2.7.dE;relaxed_wb97x.2.7.dE;relaxed_svp.2.7.dE;relaxed_summary.preference.min,0
+Supplementary Methods,12.5,1,computed,,relaxed.3.0.dE;relaxed_wb97x.3.0.dE;relaxed_svp.3.0.dE;relaxed_summary.preference.max,0
+Supplementary Methods,2.70,2,setting,,,0
+Supplementary Methods,3.00,2,computed,,relaxed_summary.preference_at.max,0
+Supplementary Methods,2.7,1,setting,,,0
+Supplementary Methods,2.8,1,setting,,,0
+Supplementary Methods,95.0,1,computed,,relaxed_summary.below.min,0
+Supplementary Methods,98.2,1,computed,,relaxed_summary.below.max,1
+Supplementary Methods,13.5,1,computed,,relaxed_summary.gain.min,0
+Supplementary Methods,1.8,1,computed,,relaxed_summary.thermal_ratio_280_340[0],0
+Supplementary Methods,2.6,1,computed,,relaxed_summary.thermal_ratio_280_340[1],0
+Supplementary Methods,2.4,1,computed,,relaxed.2.7.top_H;relaxed_levels.2.7.top,0
+Supplementary Methods,5.7,1,computed,,relaxed.2.8.top_H;relaxed_levels.2.8.top,0
+Supplementary Methods,2.7,1,setting,,,0
+Supplementary Methods,2.8,1,setting,,,0
+Supplementary Methods,2.7,1,setting,,,0
+Supplementary Methods,2.8,1,setting,,,0
+Supplementary Methods,4.8,1,computed,,relaxed_svp.2.7.barrier,0
+Supplementary Methods,8.6,1,computed,,relaxed_svp.2.8.barrier,0
+Supplementary Methods,6.4,1,computed,,relaxed_wb97x.2.7.barrier,0
+Supplementary Methods,10.6,1,computed,,relaxed_wb97x.2.8.barrier,0
+Supplementary Methods,97.2,1,computed,,relaxed_summary.wb97x_below.min,0
+Supplementary Methods,99.2,1,computed,,relaxed_summary.wb97x_below.max,1
+Supplementary Methods,-0.04,2,computed,,across_path.2.8,0
+Supplementary Methods,0.21,2,computed,,across_path.2.7;across_path_max,0
+Supplementary Methods,2.60,2,setting,,,0
+Supplementary Methods,2.70,2,setting,,,0
+Supplementary Methods,2.80,2,setting,,,0
+Supplementary Methods,2.7,1,setting,,,0
+Supplementary Methods,2.8,1,setting,,,0
+Supplementary Methods,2.66,2,computed,,preference.26IW.R;models.26IW.R;two_state.26IW.R;forces.26IW.R,0
+Supplementary Methods,2.75,2,computed,,preference.26IT.R;models.26IT.R;two_state.26IT.R;forces.26IT.R,0
+Supplementary Methods,2.69,2,literature,19,,0
+Supplementary Methods,2.76,2,literature,19,,0
+Supplementary Methods,3.3,1,literature,19,,0
+Supplementary Methods,2.7,1,literature,19,,0
+Supplementary Methods,18.1,1,computed,,rule_sets.strong_dE.min,0
+Supplementary Methods,30.8,1,computed,,preference.7U9Z.dE;rule_sets.strong[6].dE;rule_sets.strong_dE.max;models.7U9Z.dE;models.7U9Z.drive;two_state.7U9Z.dE_fixed;two_state.7U9Z.dE;main_models.preference.max;forces.7U9Z.dE;point_charges.rows.7U9Z.paper,0
+Supplementary Methods,8.3,1,computed,,preference.26IV.dE;rule_sets.moderate[0].dE;forces.26IV.dE;point_charges.rows.26IV.paper,0
+Supplementary Methods,-0.4,1,computed,,preference.8UXI.dE,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,-0.2,1,computed,,point_charges.rc.change[0],0
+Supplementary Methods,6.2,1,computed,,point_charges.rc.change[1],0
+Supplementary Methods,1.9,1,computed,,point_charges.z2.change[0],0
+Supplementary Methods,12.3,1,computed,,point_charges.z2.change[1],0
+Supplementary Methods,2.66,2,computed,,preference.26IV.pair_E3848;rule_sets.moderate[0].pair_E3848;forces.26IV.grip.E3848 O;point_charges.rows.26IV.facing;point_charges.cut,0
+Supplementary Methods,1.0,1,setting,,,0
+Supplementary Methods,2.60,2,setting,,,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,2.51,2,computed,,relaxed_sites.7U9Z.before.E3922,0
+Supplementary Methods,2.34,2,computed,,relaxed_sites.7U9Z.after.E3922,0
+Supplementary Methods,2.24,2,computed,,relaxed_sites.7U9Z.before.E3848,0
+Supplementary Methods,2.39,2,computed,,relaxed_sites.7U9Z.after.E3848,0
+Supplementary Methods,2.33,2,computed,,relaxed_sites.7U9Z.before.T4931,0
+Supplementary Methods,2.42,2,computed,,relaxed_sites.7U9Z.after.T4931,0
+Supplementary Methods,2.50,2,setting,,,0
+Supplementary Methods,3.00,2,setting,,,0
+Supplementary Methods,2.54,2,computed,,relaxed_sites.7UA4.before.E3922,0
+Supplementary Methods,2.35,2,computed,,relaxed_sites.7UA4.after.E3922,0
+Supplementary Methods,2.25,2,computed,,relaxed_sites.7UA4.before.E3848,0
+Supplementary Methods,2.34,2,computed,,relaxed_sites.7UA4.after.E3848,0
+Supplementary Methods,2.21,2,computed,,relaxed_sites.7UA4.before.T4931,0
+Supplementary Methods,2.24,2,computed,,relaxed_sites.7UA4.after.T4931,0
+Supplementary Methods,8.5,1,computed,,relaxed_models.7U9Z.below[0],0
+Caption Supplementary Table 1,3.5,1,setting,,,0
+Supplementary Tables,2.46,2,computed,,survey.rows.26IT.resolution,0
+Supplementary Tables,2.75,2,computed,,survey.rows.26IT.OO,0
+Supplementary Tables,2.46,2,computed,,survey.rows.26IT.A[0],0
+Supplementary Tables,2.90,2,computed,,survey.rows.26IT.A[1],0
+Supplementary Tables,2.33,2,computed,,survey.rows.26IT.B[0],0
+Supplementary Tables,2.46,2,computed,,survey.rows.26IT.B[1],0
+Supplementary Tables,2.28,2,computed,,survey.rows.26IT.T,0
+Supplementary Tables,2.58,2,computed,,survey.rows.26IU.resolution,0
+Supplementary Tables,4.57,2,computed,,survey.rows.26IU.OO,0
+Supplementary Tables,2.64,2,computed,,survey.rows.26IV.resolution,0
+Supplementary Tables,2.68,2,computed,,survey.rows.26IV.OO,0
+Supplementary Tables,2.66,2,computed,,survey.rows.26IV.A[0],0
+Supplementary Tables,3.04,2,computed,,survey.rows.26IV.A[1],0
+Supplementary Tables,2.33,2,computed,,survey.rows.26IV.B[0],0
+Supplementary Tables,2.51,2,computed,,survey.rows.26IV.B[1],0
+Supplementary Tables,2.31,2,computed,,survey.rows.26IV.T,0
+Supplementary Tables,3.02,2,computed,,survey.rows.26IW.resolution,0
+Supplementary Tables,2.66,2,computed,,survey.rows.26IW.OO,0
+Supplementary Tables,3.01,2,computed,,survey.rows.26IW.A[0],0
+Supplementary Tables,3.38,2,computed,,survey.rows.26IW.A[1],0
+Supplementary Tables,2.29,2,computed,,survey.rows.26IW.B[0],0
+Supplementary Tables,2.36,2,computed,,survey.rows.26IW.B[1],0
+Supplementary Tables,3.18,2,computed,,survey.rows.26IW.T,0
+Supplementary Tables,2.65,2,computed,,survey.rows.26IX.resolution,0
+Supplementary Tables,4.99,2,computed,,survey.rows.26IX.OO,0
+Supplementary Tables,3.30,2,computed,,survey.rows.7VML.resolution,0
+Supplementary Tables,5.13,2,computed,,survey.rows.7VML.OO,0
+Supplementary Tables,3.50,2,computed,,survey.rows.7VMO.resolution,0
+Supplementary Tables,3.22,2,computed,,survey.rows.7VMO.OO,0
+Supplementary Tables,2.86,2,computed,,survey.rows.7VMO.A[0],0
+Supplementary Tables,4.89,2,computed,,survey.rows.7VMO.A[1],0
+Supplementary Tables,2.44,2,computed,,survey.rows.7VMO.B[0],0
+Supplementary Tables,2.59,2,computed,,survey.rows.7VMO.B[1],0
+Supplementary Tables,2.88,2,computed,,survey.rows.7VMO.T,0
+Supplementary Tables,3.50,2,computed,,survey.rows.7VMP.resolution,0
+Supplementary Tables,3.22,2,computed,,survey.rows.7VMP.OO,0
+Supplementary Tables,3.07,2,computed,,survey.rows.7VMP.A[0],0
+Supplementary Tables,5.07,2,computed,,survey.rows.7VMP.A[1],0
+Supplementary Tables,2.44,2,computed,,survey.rows.7VMP.B[0],0
+Supplementary Tables,2.88,2,computed,,survey.rows.7VMP.B[1],0
+Supplementary Tables,2.97,2,computed,,survey.rows.7VMP.T,0
+Supplementary Tables,3.50,2,computed,,survey.rows.8DTY.resolution,0
+Supplementary Tables,4.32,2,computed,,survey.rows.8DTY.OO,0
+Supplementary Tables,3.40,2,computed,,survey.rows.8RRS.resolution,0
+Supplementary Tables,2.99,2,computed,,survey.rows.8RRS.OO,0
+Supplementary Tables,2.77,2,computed,,survey.rows.8RRS.A[0],0
+Supplementary Tables,4.19,2,computed,,survey.rows.8RRS.A[1],0
+Supplementary Tables,2.22,2,computed,,survey.rows.8RRS.B[0],0
+Supplementary Tables,3.13,2,computed,,survey.rows.8RRS.B[1],0
+Supplementary Tables,2.34,2,computed,,survey.rows.8RRS.T,0
+Supplementary Tables,3.11,2,computed,,survey.rows.7U9Q.resolution,0
+Supplementary Tables,6.02,2,computed,,survey.rows.7U9Q.OO,0
+Supplementary Tables,2.68,2,computed,,survey.rows.7U9T.resolution,0
+Supplementary Tables,6.09,2,computed,,survey.rows.7U9T.OO,0
+Supplementary Tables,2.58,2,computed,,survey.rows.7U9X.resolution,0
+Supplementary Tables,4.23,2,computed,,survey.rows.7U9X.OO,0
+Supplementary Tables,3.29,2,computed,,survey.rows.7U9Z.resolution,0
+Supplementary Tables,3.58,2,computed,,survey.rows.7U9Z.OO,0
+Supplementary Tables,2.76,2,computed,,survey.rows.7U9Z.A[0],0
+Supplementary Tables,3.40,2,computed,,survey.rows.7U9Z.A[1],0
+Supplementary Tables,2.39,2,computed,,survey.rows.7U9Z.B[0],0
+Supplementary Tables,3.64,2,computed,,survey.rows.7U9Z.B[1],0
+Supplementary Tables,2.41,2,computed,,survey.rows.7U9Z.T,0
+Supplementary Tables,2.99,2,computed,,survey.rows.7UA1.resolution,0
+Supplementary Tables,5.09,2,computed,,survey.rows.7UA1.OO,0
+Supplementary Tables,2.97,2,computed,,survey.rows.7UA3.resolution,0
+Supplementary Tables,4.81,2,computed,,survey.rows.7UA3.OO,0
+Supplementary Tables,2.93,2,computed,,survey.rows.7UA4.resolution,0
+Supplementary Tables,2.99,2,computed,,survey.rows.7UA4.OO,0
+Supplementary Tables,2.52,2,computed,,survey.rows.7UA4.A[0],0
+Supplementary Tables,3.12,2,computed,,survey.rows.7UA4.A[1],0
+Supplementary Tables,2.38,2,computed,,survey.rows.7UA4.B[0],0
+Supplementary Tables,3.02,2,computed,,survey.rows.7UA4.B[1],0
+Supplementary Tables,2.41,2,computed,,survey.rows.7UA4.T,0
+Supplementary Tables,2.83,2,computed,,survey.rows.7UA5.resolution,0
+Supplementary Tables,5.36,2,computed,,survey.rows.7UA5.OO,0
+Supplementary Tables,3.18,2,computed,,survey.rows.8UQ3.resolution,0
+Supplementary Tables,5.65,2,computed,,survey.rows.8UQ3.OO,0
+Supplementary Tables,3.08,2,computed,,survey.rows.8UXG.resolution,0
+Supplementary Tables,5.50,2,computed,,survey.rows.8UXG.OO,0
+Supplementary Tables,3.29,2,computed,,survey.rows.8UXI.resolution,0
+Supplementary Tables,3.51,2,computed,,survey.rows.8UXI.OO,0
+Supplementary Tables,2.54,2,computed,,survey.rows.8UXI.A[0],0
+Supplementary Tables,3.38,2,computed,,survey.rows.8UXI.A[1],0
+Supplementary Tables,2.46,2,computed,,survey.rows.8UXI.B[0],0
+Supplementary Tables,3.95,2,computed,,survey.rows.8UXI.B[1],0
+Supplementary Tables,2.47,2,computed,,survey.rows.8UXI.T,0
+Caption Supplementary Table 2,1.0,1,setting,,,0
+Caption Supplementary Table 2,1.0,1,setting,,,0
+Supplementary Tables,2.93,2,computed,,survey.rows.7UA4.resolution;series.7UA4.resolution;models.7UA4.resolution,0
+Supplementary Tables,2.99,2,computed,,preference.7UA4.R;models.7UA4.R;two_state.7UA4.R;forces.7UA4.R,0
+Supplementary Tables,3.12,2,computed,,preference.7UA4.pair_E3848;models.7UA4.pair_E3848;models.7UA4.E3848[1];forces.7UA4.grip.E3848 O;point_charges.rows.7UA4.facing,0
+Supplementary Tables,2.38,2,computed,,preference.7UA4.pair_E3922;models.7UA4.pair_E3922;models.7UA4.E3922[0];forces.7UA4.grip.E3922 O,0
+Supplementary Tables,-26.1,1,computed,,two_state.7UA4.dE_fixed;ca_removal.7UA4.with;forces.7UA4.dE;point_charges.rows.7UA4.paper,0
+Supplementary Tables,4.22,2,computed,,two_state.7UA4.barrier_from_E3922;two_state.7UA4.barrier_table,0
+Supplementary Tables,-26.1,1,computed,,ca_removal.7UA4.with,0
+Supplementary Tables,-7.7,1,computed,,ca_removal.7UA4.without,0
+Supplementary Tables,3.29,2,computed,,survey.rows.7U9Z.resolution;models.7U9Z.resolution,0
+Supplementary Tables,3.58,2,computed,,preference.7U9Z.R;models.7U9Z.R;two_state.7U9Z.R;forces.7U9Z.R,0
+Supplementary Tables,3.40,2,computed,,preference.7U9Z.pair_E3848;models.7U9Z.pair_E3848;models.7U9Z.E3848[1];forces.7U9Z.grip.E3848 O;point_charges.rows.7U9Z.facing,0
+Supplementary Tables,2.39,2,computed,,preference.7U9Z.pair_E3922;models.7U9Z.pair_E3922;models.7U9Z.E3922[0];forces.7U9Z.grip.E3922 O,0
+Supplementary Tables,-30.8,1,computed,,preference.7U9Z.dE;models.7U9Z.dE;two_state.7U9Z.dE_fixed;two_state.7U9Z.dE;forces.7U9Z.dE;point_charges.rows.7U9Z.paper,0
+Supplementary Tables,26.23,2,computed,,two_state.7U9Z.barrier_from_E3922;two_state.7U9Z.barrier_table,0
+Supplementary Tables,3.02,2,computed,,survey.rows.26IW.resolution;models.26IW.resolution;paired_refinements.resolution.26IW,0
+Supplementary Tables,2.66,2,computed,,preference.26IW.R;models.26IW.R;two_state.26IW.R;forces.26IW.R,0
+Supplementary Tables,3.01,2,computed,,preference.26IW.pair_E3848;models.26IW.pair_E3848;models.26IW.E3848[0];forces.26IW.grip.E3848 O;point_charges.rows.26IW.facing,0
+Supplementary Tables,2.29,2,computed,,preference.26IW.pair_E3922;models.26IW.pair_E3922;models.26IW.E3922[0];forces.26IW.grip.E3922 O,0
+Supplementary Tables,-25.0,1,computed,,preference.26IW.dE;models.26IW.dE;two_state.26IW.dE_fixed;two_state.26IW.dE;ca_removal.26IW.with;forces.26IW.dE;point_charges.rows.26IW.paper,0
+Supplementary Tables,-25.0,1,computed,,ca_removal.26IW.with,0
+Supplementary Tables,2.0,1,computed,,ca_removal.26IW.without,0
+Supplementary Tables,2.46,2,computed,,survey.rows.26IT.resolution;models.26IT.resolution;paired_refinements.resolution.26IT,0
+Supplementary Tables,2.75,2,computed,,preference.26IT.R;models.26IT.R;two_state.26IT.R;forces.26IT.R,0
+Supplementary Tables,2.90,2,computed,,preference.26IT.pair_E3848;models.26IT.pair_E3848;models.26IT.E3848[1];forces.26IT.grip.E3848 O;point_charges.rows.26IT.facing,0
+Supplementary Tables,2.34,2,computed,,preference.26IT.pair_E3922;models.26IT.pair_E3922;models.26IT.E3922[0];forces.26IT.grip.E3922 O,0
+Supplementary Tables,-18.1,1,computed,,two_state.26IT.dE_fixed;ca_removal.26IT.with;forces.26IT.dE;point_charges.rows.26IT.paper,0
+Supplementary Tables,0.14,2,computed,,two_state.26IT.barrier_table,0
+Supplementary Tables,-18.1,1,computed,,ca_removal.26IT.with,0
+Supplementary Tables,-2.0,1,computed,,ca_removal.26IT.without,0
+Supplementary Tables,3.29,2,computed,,survey.rows.8UXI.resolution,0
+Supplementary Tables,3.51,2,computed,,preference.8UXI.R;forces.8UXI.R,0
+Supplementary Tables,2.54,2,computed,,preference.8UXI.pair_E3848;forces.8UXI.grip.E3848 O;point_charges.rows.8UXI.facing,0
+Supplementary Tables,2.46,2,computed,,preference.8UXI.pair_E3922;forces.8UXI.grip.E3922 O,0
+Supplementary Tables,-0.4,1,computed,,preference.8UXI.dE;forces.8UXI.dE;point_charges.rows.8UXI.paper,0
+Supplementary Tables,3.40,2,computed,,survey.rows.8RRS.resolution,0
+Supplementary Tables,2.99,2,computed,,preference.8RRS.R;forces.8RRS.R,0
+Supplementary Tables,2.77,2,computed,,preference.8RRS.pair_E3848;forces.8RRS.grip.E3848 O;point_charges.rows.8RRS.facing,0
+Supplementary Tables,2.22,2,computed,,preference.8RRS.pair_E3922;forces.8RRS.grip.E3922 O,0
+Supplementary Tables,-21.0,1,computed,,preference.8RRS.dE;forces.8RRS.dE;point_charges.rows.8RRS.paper,0
+Supplementary Tables,3.50,2,computed,,survey.rows.7VMO.resolution,0
+Supplementary Tables,3.22,2,computed,,preference.7VMO.R;forces.7VMO.R,0
+Supplementary Tables,2.86,2,computed,,preference.7VMO.pair_E3848;forces.7VMO.grip.E3848 O;point_charges.rows.7VMO.facing,0
+Supplementary Tables,2.59,2,computed,,preference.7VMO.pair_E3922;forces.7VMO.grip.E3922 O,0
+Supplementary Tables,-24.0,1,computed,,preference.7VMO.dE;forces.7VMO.dE;point_charges.rows.7VMO.paper,0
+Supplementary Tables,3.50,2,computed,,survey.rows.7VMP.resolution,0
+Supplementary Tables,3.22,2,computed,,preference.7VMP.R;forces.7VMP.R,0
+Supplementary Tables,3.07,2,computed,,preference.7VMP.pair_E3848;forces.7VMP.grip.E3848 O;point_charges.rows.7VMP.facing,0
+Supplementary Tables,2.88,2,computed,,preference.7VMP.pair_E3922;forces.7VMP.grip.E3922 O,0
+Supplementary Tables,-23.4,1,computed,,preference.7VMP.dE;forces.7VMP.dE;point_charges.rows.7VMP.paper,0
+Supplementary Tables,2.64,2,computed,,survey.rows.26IV.resolution;paired_refinements.resolution.26IV,0
+Supplementary Tables,2.68,2,computed,,preference.26IV.R;forces.26IV.R,0
+Supplementary Tables,2.66,2,computed,,preference.26IV.pair_E3848;forces.26IV.grip.E3848 O;point_charges.rows.26IV.facing,0
+Supplementary Tables,2.51,2,computed,,preference.26IV.pair_E3922;forces.26IV.grip.E3922 O,0
+Supplementary Tables,-8.3,1,computed,,preference.26IV.dE;forces.26IV.dE;point_charges.rows.26IV.paper,0
+Supplementary Tables,2.58,2,computed,,survey.rows.7U9X.resolution,0
+Supplementary Tables,4.23,2,computed,,free.rows[0].OO;free.all[0].OO,0
+Supplementary Tables,37.1,1,computed,,free.rows[0].dE;free.all[0].dE,0
+Supplementary Tables,2.68,2,computed,,survey.rows.7U9T.resolution,0
+Supplementary Tables,6.09,2,computed,,free.rows[1].OO;free.all[1].OO,0
+Supplementary Tables,9.8,1,computed,,free.rows[1].dE;free.stats.low;free.all[1].dE,0
+Supplementary Tables,2.83,2,computed,,survey.rows.7UA5.resolution,0
+Supplementary Tables,5.36,2,computed,,free.rows[2].OO;free.all[2].OO,0
+Supplementary Tables,48.2,1,computed,,free.rows[2].dE;free.stats.high;free.all[2].dE,0
+Supplementary Tables,2.97,2,computed,,survey.rows.7UA3.resolution;series.7UA3.resolution,0
+Supplementary Tables,4.81,2,computed,,free.rows[3].OO;free.all[3].OO,0
+Supplementary Tables,35.7,1,computed,,free.rows[3].dE;free.all[3].dE,0
+Supplementary Tables,3.11,2,computed,,survey.rows.7U9Q.resolution,0
+Supplementary Tables,6.02,2,computed,,free.rows[4].OO;free.all[4].OO,0
+Supplementary Tables,12.8,1,computed,,free.rows[4].dE;free.all[4].dE,0
+Supplementary Tables,2.58,2,computed,,survey.rows.26IU.resolution;paired_refinements.resolution.26IU,0
+Supplementary Tables,4.57,2,computed,,free.all[5].OO,0
+Supplementary Tables,32.4,1,computed,,free.all[5].dE,0
+Caption Supplementary Table 3,2.65,2,setting,,,0
+Caption Supplementary Table 3,2.60,2,setting,,,0
+Supplementary Tables,2.99,2,computed,,ua4.R,0
+Supplementary Tables,25.1,1,computed,,models.7UA4.drive;ua4.at_280.drive;ua4.at_340.drive,0
+Supplementary Tables,4.22,2,computed,,ua4.barrier;ua4.at_280.barrier;ua4.at_340.barrier,0
+Supplementary Tables,9.3e-3,1,computed,,ua4.T_280;ua4.at_280.T_H,0
+Supplementary Tables,96.3,1,computed,,ua4.at_280.below,0
+Supplementary Tables,18.0,1,computed,,ua4.at_280.enhancement,0
+Supplementary Tables,2.99,2,computed,,ua4.R,0
+Supplementary Tables,25.1,1,computed,,models.7UA4.drive;ua4.at_280.drive;ua4.at_340.drive,0
+Supplementary Tables,4.22,2,computed,,ua4.barrier;ua4.at_280.barrier;ua4.at_340.barrier,0
+Supplementary Tables,1.2e-2,1,computed,,ua4.T_H,0
+Supplementary Tables,93.7,1,computed,,ua4.below,0
+Supplementary Tables,10.8,1,computed,,ua4.enhancement,0
+Supplementary Tables,2.99,2,computed,,ua4.R,0
+Supplementary Tables,25.1,1,computed,,models.7UA4.drive;ua4.at_280.drive;ua4.at_340.drive,0
+Supplementary Tables,4.22,2,computed,,ua4.barrier;ua4.at_280.barrier;ua4.at_340.barrier,0
+Supplementary Tables,1.4e-2,1,computed,,ua4.T_340;ua4.at_340.T_H,0
+Supplementary Tables,90.5,1,computed,,ua4.at_340.below,0
+Supplementary Tables,7.2,1,computed,,ua4.at_340.enhancement,0
+Supplementary Tables,3.10,2,computed,,scan_7UA4[0].OO;scan_7UA4_summary.held[0],0
+Supplementary Tables,29.6,1,computed,,scan_7UA4[0].drive,0
+Supplementary Tables,6.99,2,computed,,scan_7UA4[0].barrier,0
+Supplementary Tables,2.7e-4,1,computed,,scan_7UA4[0].T_H,0
+Supplementary Tables,97.1,1,computed,,scan_7UA4[0].below;scan_7UA4_summary.below.max,0
+Supplementary Tables,22.8,1,computed,,scan_7UA4[0].enhancement,0
+Supplementary Tables,3.00,2,computed,,scan_7UA4[1].OO;scan_7UA4_summary.held[1],0
+Supplementary Tables,25.5,1,computed,,scan_7UA4[1].drive,0
+Supplementary Tables,4.41,2,computed,,scan_7UA4[1].barrier,0
+Supplementary Tables,8.5e-3,1,computed,,scan_7UA4[1].T_H,0
+Supplementary Tables,93.9,1,computed,,scan_7UA4[1].below,0
+Supplementary Tables,11.0,1,computed,,scan_7UA4[1].enhancement,0
+Supplementary Tables,2.90,2,computed,,scan_7UA4[2].OO;scan_7UA4_summary.held[2],0
+Supplementary Tables,21.4,1,computed,,scan_7UA4[2].drive,0
+Supplementary Tables,2.21,2,computed,,scan_7UA4[2].barrier,0
+Supplementary Tables,1.3e-1,1,computed,,scan_7UA4[2].T_H,0
+Supplementary Tables,85.0,1,computed,,scan_7UA4[2].below;scan_7UA4_summary.below.min,0
+Supplementary Tables,4.7,1,computed,,scan_7UA4[2].enhancement,0
+Supplementary Tables,2.80,2,computed,,scan_7UA4[3].OO;scan_7UA4_summary.flat[0],0
+Supplementary Tables,17.0,1,computed,,scan_7UA4[3].drive,0
+Supplementary Tables,0.62,2,computed,,scan_7UA4[3].barrier;scan_7UA4_summary.flat_max_barrier,0
+Supplementary Tables,5.9e-1,1,computed,,scan_7UA4[3].T_H,0
+Supplementary Tables,47.6,1,computed,,scan_7UA4[3].below,0
+Supplementary Tables,1.6,1,computed,,scan_7UA4[3].enhancement,0
+Supplementary Tables,2.70,2,computed,,scan_7UA4[4].OO;scan_7UA4_summary.flat[1],0
+Supplementary Tables,15.3,1,computed,,scan_7UA4[4].drive,0
+Supplementary Tables,3.00,2,computed,,relaxed.3.0.OO,0
+Supplementary Tables,12.5,1,computed,,relaxed.3.0.dE,0
+Supplementary Tables,17.80,2,computed,,relaxed.3.0.barrier,0
+Supplementary Tables,8.0e-11,1,computed,,relaxed.3.0.T_H,0
+Supplementary Tables,99.8,1,computed,,relaxed.3.0.below,0
+Supplementary Tables,277.2,1,computed,,relaxed.3.0.enhancement,0
+Supplementary Tables,2.90,2,computed,,relaxed.2.9.OO,0
+Supplementary Tables,11.8,1,computed,,relaxed.2.9.dE,0
+Supplementary Tables,12.98,2,computed,,relaxed.2.9.barrier,0
+Supplementary Tables,6.8e-8,1,computed,,relaxed.2.9.T_H,0
+Supplementary Tables,99.3,1,computed,,relaxed.2.9.below,0
+Supplementary Tables,97.3,1,computed,,relaxed.2.9.enhancement,0
+Supplementary Tables,2.80,2,computed,,relaxed.2.8.OO,0
+Supplementary Tables,10.9,1,computed,,relaxed.2.8.dE,0
+Supplementary Tables,9.11,2,computed,,relaxed.2.8.barrier,0
+Supplementary Tables,1.5e-5,1,computed,,relaxed.2.8.T_H,0
+Supplementary Tables,98.2,1,computed,,relaxed.2.8.below,0
+Supplementary Tables,39.0,1,computed,,relaxed.2.8.enhancement,0
+Supplementary Tables,2.75,2,computed,,relaxed.2.75.OO,0
+Supplementary Tables,10.4,1,computed,,relaxed.2.75.dE,0
+Supplementary Tables,6.60,2,computed,,relaxed.2.75.barrier,0
+Supplementary Tables,4.2e-4,1,computed,,relaxed.2.75.T_H,0
+Supplementary Tables,96.3,1,computed,,relaxed.2.75.below,0
+Supplementary Tables,18.6,1,computed,,relaxed.2.75.enhancement,0
+Supplementary Tables,2.70,2,computed,,relaxed.2.7.OO,0
+Supplementary Tables,9.8,1,computed,,relaxed.2.7.dE,0
+Supplementary Tables,5.18,2,computed,,relaxed.2.7.barrier,0
+Supplementary Tables,3.0e-3,1,computed,,relaxed.2.7.T_H,0
+Supplementary Tables,95.0,1,computed,,relaxed.2.7.below,0
+Supplementary Tables,13.5,1,computed,,relaxed.2.7.enhancement,0
+Supplementary Tables,2.65,2,computed,,relaxed.2.65.OO,0
+Supplementary Tables,9.2,1,computed,,relaxed.2.65.dE,0
+Supplementary Tables,2.99,2,computed,,relaxed.2.65.barrier,0
+Supplementary Tables,5.5e-2,1,computed,,relaxed.2.65.T_H,0
+Supplementary Tables,90.1,1,computed,,relaxed.2.65.below,0
+Supplementary Tables,7.1,1,computed,,relaxed.2.65.enhancement,0
+Supplementary Tables,2.60,2,computed,,relaxed.2.6.OO,0
+Supplementary Tables,8.2,1,computed,,relaxed.2.6.dE,0
+Supplementary Tables,1.42,2,computed,,relaxed.2.6.barrier,0
+Supplementary Tables,3.3e-1,1,computed,,relaxed.2.6.T_H,0
+Supplementary Tables,76.3,1,computed,,relaxed.2.6.below,0
+Supplementary Tables,3.3,1,computed,,relaxed.2.6.enhancement,0
+Supplementary Tables,2.55,2,computed,,relaxed.2.55.OO,0
+Supplementary Tables,2.90,2,computed,,relaxed_wb97x.2.9.OO,0
+Supplementary Tables,14.62,2,computed,,relaxed_wb97x.2.9.barrier,0
+Supplementary Tables,1.3e-8,1,computed,,relaxed_wb97x.2.9.T_H,0
+Supplementary Tables,99.7,1,computed,,relaxed_wb97x.2.9.below,0
+Supplementary Tables,263.0,1,computed,,relaxed_wb97x.2.9.enhancement,0
+Supplementary Tables,2.80,2,computed,,relaxed_wb97x.2.8.OO,0
+Supplementary Tables,10.55,2,computed,,relaxed_wb97x.2.8.barrier,0
+Supplementary Tables,3.2e-6,1,computed,,relaxed_wb97x.2.8.T_H,0
+Supplementary Tables,99.2,1,computed,,relaxed_wb97x.2.8.below,0
+Supplementary Tables,88.7,1,computed,,relaxed_wb97x.2.8.enhancement,0
+Supplementary Tables,2.70,2,computed,,relaxed_wb97x.2.7.OO,0
+Supplementary Tables,6.37,2,computed,,relaxed_wb97x.2.7.barrier,0
+Supplementary Tables,7.7e-4,1,computed,,relaxed_wb97x.2.7.T_H,0
+Supplementary Tables,97.2,1,computed,,relaxed_wb97x.2.7.below,0
+Supplementary Tables,23.6,1,computed,,relaxed_wb97x.2.7.enhancement,0
+Supplementary Tables,2.60,2,computed,,relaxed_wb97x.2.6.OO,0
+Supplementary Tables,2.21,2,computed,,relaxed_wb97x.2.6.barrier,0
+Supplementary Tables,1.5e-1,1,computed,,relaxed_wb97x.2.6.T_H,0
+Supplementary Tables,86.8,1,computed,,relaxed_wb97x.2.6.below,0
+Supplementary Tables,5.5,1,computed,,relaxed_wb97x.2.6.enhancement,0
+Supplementary Tables,66.0,1,computed,,forces.7UA4.dF.E3848 O,0
+Supplementary Tables,54.0,1,computed,,forces.7UA4.dF.E3922 O,0
+Supplementary Tables,52.9,1,computed,,forces.7UA4.dF.Ca,0
+Supplementary Tables,4.6,1,computed,,forces.7UA4.dF.T4931 O,0
+Supplementary Tables,0.82,2,computed,,forces.7UA4.toward.E3922 O,0
+Supplementary Tables,-0.84,2,computed,,forces.7UA4.toward.T4931 O,0
+Supplementary Tables,83.1,1,computed,,forces.7UA4.pull.E3922,0
+Supplementary Tables,-39.4,1,computed,,forces.7UA4.pull.E3848,0
+Supplementary Tables,83.2,1,computed,,forces.7U9Z.dF.E3848 O,0
+Supplementary Tables,63.9,1,computed,,forces.7U9Z.dF.E3922 O,0
+Supplementary Tables,70.0,1,computed,,forces.7U9Z.dF.Ca,0
+Supplementary Tables,6.6,1,computed,,forces.7U9Z.dF.T4931 O,0
+Supplementary Tables,0.91,2,computed,,forces.7U9Z.toward.E3922 O,0
+Supplementary Tables,-0.94,2,computed,,forces.7U9Z.toward.T4931 O,0
+Supplementary Tables,81.8,1,computed,,forces.7U9Z.pull.E3922,0
+Supplementary Tables,-45.3,1,computed,,forces.7U9Z.pull.E3848,0
+Supplementary Tables,76.2,1,computed,,forces.8UXI.dF.E3848 O,0
+Supplementary Tables,55.8,1,computed,,forces.8UXI.dF.E3922 O,0
+Supplementary Tables,102.5,1,computed,,forces.8UXI.dF.Ca,0
+Supplementary Tables,5.8,1,computed,,forces.8UXI.dF.T4931 O,0
+Supplementary Tables,0.76,2,computed,,forces.8UXI.toward.E3922 O,0
+Supplementary Tables,-0.86,2,computed,,forces.8UXI.toward.T4931 O,0
+Supplementary Tables,79.6,1,computed,,forces.8UXI.pull.E3922,0
+Supplementary Tables,-62.5,1,computed,,forces.8UXI.pull.E3848,0
+Supplementary Tables,58.4,1,computed,,forces.26IW.dF.E3848 O,0
+Supplementary Tables,60.0,1,computed,,forces.26IW.dF.E3922 O,0
+Supplementary Tables,37.5,1,computed,,forces.26IW.dF.Ca,0
+Supplementary Tables,1.4,1,computed,,forces.26IW.dF.T4931 O,0
+Supplementary Tables,0.76,2,computed,,forces.26IW.toward.E3922 O,0
+Supplementary Tables,-0.90,2,computed,,forces.26IW.toward.T4931 O,0
+Supplementary Tables,55.2,1,computed,,forces.26IW.pull.E3922,0
+Supplementary Tables,-48.0,1,computed,,forces.26IW.pull.E3848,0
+Supplementary Tables,55.0,1,computed,,forces.26IT.dF.E3848 O,0
+Supplementary Tables,52.2,1,computed,,forces.26IT.dF.E3922 O,0
+Supplementary Tables,45.9,1,computed,,forces.26IT.dF.Ca,0
+Supplementary Tables,4.4,1,computed,,forces.26IT.dF.T4931 O,0
+Supplementary Tables,0.75,2,computed,,forces.26IT.toward.E3922 O,0
+Supplementary Tables,-0.92,2,computed,,forces.26IT.toward.T4931 O,0
+Supplementary Tables,59.4,1,computed,,forces.26IT.pull.E3922,0
+Supplementary Tables,-50.4,1,computed,,forces.26IT.pull.E3848,0
+Supplementary Tables,45.8,1,computed,,forces.8RRS.dF.E3848 O,0
+Supplementary Tables,57.2,1,computed,,forces.8RRS.dF.E3922 O,0
+Supplementary Tables,63.2,1,computed,,forces.8RRS.dF.Ca,0
+Supplementary Tables,7.2,1,computed,,forces.8RRS.dF.T4931 O,0
+Supplementary Tables,0.83,2,computed,,forces.8RRS.toward.E3922 O,0
+Supplementary Tables,-0.75,2,computed,,forces.8RRS.toward.T4931 O,0
+Supplementary Tables,49.0,1,computed,,forces.8RRS.pull.E3922,0
+Supplementary Tables,-61.5,1,computed,,forces.8RRS.pull.E3848,0
+Supplementary Tables,68.5,1,computed,,forces.7VMO.dF.E3848 O,0
+Supplementary Tables,74.2,1,computed,,forces.7VMO.dF.E3922 O,0
+Supplementary Tables,57.6,1,computed,,forces.7VMO.dF.Ca,0
+Supplementary Tables,5.7,1,computed,,forces.7VMO.dF.T4931 O,0
+Supplementary Tables,0.69,2,computed,,forces.7VMO.toward.E3922 O,0
+Supplementary Tables,-0.87,2,computed,,forces.7VMO.toward.T4931 O,0
+Supplementary Tables,75.8,1,computed,,forces.7VMO.pull.E3922,0
+Supplementary Tables,-22.1,1,computed,,forces.7VMO.pull.E3848,0
+Supplementary Tables,70.0,1,computed,,forces.7VMP.dF.E3848 O,0
+Supplementary Tables,76.1,1,computed,,forces.7VMP.dF.E3922 O,0
+Supplementary Tables,44.2,1,computed,,forces.7VMP.dF.Ca,0
+Supplementary Tables,5.1,1,computed,,forces.7VMP.dF.T4931 O,0
+Supplementary Tables,0.63,2,computed,,forces.7VMP.toward.E3922 O,0
+Supplementary Tables,-0.83,2,computed,,forces.7VMP.toward.T4931 O,0
+Supplementary Tables,69.9,1,computed,,forces.7VMP.pull.E3922,0
+Supplementary Tables,-21.7,1,computed,,forces.7VMP.pull.E3848,0
+Supplementary Tables,57.7,1,computed,,forces.26IV.dF.E3848 O,0
+Supplementary Tables,60.1,1,computed,,forces.26IV.dF.E3922 O,0
+Supplementary Tables,41.8,1,computed,,forces.26IV.dF.Ca,0
+Supplementary Tables,3.7,1,computed,,forces.26IV.dF.T4931 O,0
+Supplementary Tables,0.61,2,computed,,forces.26IV.toward.E3922 O,0
+Supplementary Tables,-0.89,2,computed,,forces.26IV.toward.T4931 O,0
+Supplementary Tables,61.9,1,computed,,forces.26IV.pull.E3922,0
+Supplementary Tables,-45.6,1,computed,,forces.26IV.pull.E3848,0

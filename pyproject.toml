@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ryr2-proton-tunneling-repro"
+version = "5.1.0"
+description = "Reproduction of the calculations of 'Proton tunneling at the origin of regenerative calcium release'"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = "CC0-1.0"
+license-files = ["LICENSE"]
+dependencies = []          # exact versions are pinned in requirements/*.txt and installed by setup.ps1
+
+[tool.setuptools.packages.find]
+where = ["src"]

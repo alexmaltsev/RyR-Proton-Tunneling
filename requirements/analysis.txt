@@ -1,0 +1,17 @@
+# Python 3.11 (3.11.16 was used). Values, tables, datasets, figures, PyMOL renders, survey and downloads.
+# Pinned from the environment that produced the figures of the paper (python-docx and lxml left out: they only built the manuscript).
+contourpy==1.3.3
+cycler==0.12.1
+defusedxml==0.7.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.4.6
+packaging==26.3
+pillow==13.0.0
+pymol-open-source-whl==3.2.0.3
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.17.1
+typing_extensions==4.16.0
+tzdata==2026.6

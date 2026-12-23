@@ -1,0 +1,28 @@
+{
+ "structure": "7UA4",
+ "R_A": 2.98863781679883,
+ "rows": {
+  "E3848_side": {
+   "point": "q03",
+   "q_A": -0.98863782,
+   "energy_without_Ca_Eh": -784.0614088509035,
+   "aufbau_gap_Eh": 0.16751180787719008,
+   "elapsed_s": 457.76499999995576
+  },
+  "E3922_side": {
+   "point": "q29",
+   "q_A": 0.98863782,
+   "energy_without_Ca_Eh": -784.0490791235184,
+   "aufbau_gap_Eh": 0.1906373563328402,
+   "elapsed_s": 426.375
+  },
+  "midpoint": {
+   "point": "q16",
+   "q_A": 0.0,
+   "energy_without_Ca_Eh": -784.0322680949071,
+   "aufbau_gap_Eh": 0.21210606564648754,
+   "elapsed_s": 278.89000000001397
+  }
+ },
+ "dE_without_Ca_kcal_mol": -7.737020746779414
+}

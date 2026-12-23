@@ -1,0 +1,19 @@
+name: Verify paper outputs
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up the analysis environment
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File setup.ps1 analysis
+      - name: Regenerate the paper outputs
+        run: .\.venv-analysis\Scripts\python.exe -X utf8 repro.py quick
+      - name: Check numerical results and figures
+        run: .\.venv-analysis\Scripts\python.exe -m unittest discover -s tests -v
